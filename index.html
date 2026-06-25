@@ -1,0 +1,1900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AtelierC | Home</title>
+        <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- favicon -->
+     <link rel="shortcut icon" href="https://i.postimg.cc/QdQKnfWY/logo.png" type="image/x-icon">
+
+    <!-- flowbite -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Birthstone&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Jura:wght@300..700&family=Love+Light&family=Nabla&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Parisienne&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&family=Press+Start+2P&family=Quicksand:wght@300..700&family=WindSong:wght@400;500&display=swap" rel="stylesheet">  
+
+<style>
+  #lt{
+    font-family: "Parisienne", cursive;
+  }
+
+  /* ---- Pricing card shimmer beam ---- */
+.shimmer-line {
+  z-index: 1;
+}
+.price-card--popular > *:not(.shimmer-line) {
+  position: relative;
+  z-index: 2;
+}
+.shimmer-beam {
+  position: absolute;
+  top: -60%;
+  left: -80%;
+  width: 50%;
+  height: 220%;
+  background: linear-gradient(
+    105deg,
+    transparent 40%,
+    rgba(251,191,36,0.18) 50%,
+    rgba(255,255,255,0.28) 55%,
+    rgba(251,191,36,0.12) 60%,
+    transparent 70%
+  );
+  transform: skewX(-15deg);
+}
+
+.price-card {
+  transform-style: preserve-3d;
+}
+
+#gallery {
+    background: linear-gradient(
+        180deg,
+        #f5f5f4 0%,
+        #fdf2f8 50%,
+        #f5f5f4 100%
+    );
+}
+
+
+.testimonial-heading {
+    color: #881337; /* rose-900 */
+}
+
+.testimonial-text {
+    color: #57534e; /* stone-600 */
+}
+
+.testimonial-card {
+    background: #ffffff;
+    color: #1c1917;
+    border: 1px solid #e7e5e4;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    transition: all .3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-6px);
+    border-color: #881337;
+    box-shadow: 0 15px 35px rgba(136,19,55,.15);
+}
+
+.testimonial-card h5 {
+    color: #1c1917;
+}
+
+.testimonial-card span {
+    color: #78716c;
+}
+
+.text-yellow-400 {
+    color: #f59e0b !important;
+}
+
+@keyframes testimonialScroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.animate-testimonial-scroll {
+    animation: testimonialScroll 18s linear infinite;
+}
+
+.animate-testimonial-scroll:hover {
+    animation-play-state: paused;
+}
+
+#pricing{
+    background: linear-gradient(
+        135deg,
+        #fafaf9 0%,
+        #ffffff 50%,
+        #f5f5f4 100%
+    );
+}
+.testimonial-section{
+    background:
+    radial-gradient(
+        ellipse at center,
+        rgba(136,19,55,.07) 0%,
+        transparent 55%
+    ),
+    #f5f5f4;
+}
+#services{
+    background:
+    radial-gradient(
+        circle at top right,
+        rgba(136,19,55,.06),
+        transparent 30%
+    ),
+    radial-gradient(
+        circle at bottom left,
+        rgba(120,113,108,.05),
+        transparent 35%
+    ),
+    linear-gradient(
+        180deg,
+        #f8faf7 0%,
+        #eef0ea 50%,
+        #f8faf7 100%
+    );
+}
+
+#services h1{
+   font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #881337;
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+
+
+</style>
+</head>
+<body class="bg-[#e2e4dc]">
+
+<header>
+<nav class="bg-stone-50/90 backdrop-blur-xs fixed top-0 start-0 w-full z-50 border-b border-stone-200 ">
+   <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <!-- Adjusted container alignment with items-center -->
+    <a href="index.html" class="flex items-center gap-2 sm:space-x-3 rtl:space-x-reverse">
+        <!-- Made image fluid on mobile using max-width, maintaining proportions -->
+        <img src="https://i.postimg.cc/QdQKnfWY/logo.png" class="w-14 h-auto sm:w-[80px]" alt="Atelier C Logo">
+        
+        <!-- Standardized text sizes using fluid responsive sizing classes -->
+        <span class="text-xl mt-5 sm:text-2xl md:text-3xl text-heading font-semibold whitespace-nowrap tracking-tight" id="lt">
+            Atelier<span class="text-base sm:text-lg md:text-xl font-bold text-rose-900 ml-0.5">C</span>
+        </span>
+    </a>
+    <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+        <!-- <button type="button" class="text-white bg-rose-900 hover:bg-rose-800 box-border border border-transparent rounded focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-3 py-2 focus:outline-none">Get started</button>  -->
+        <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-rose-900  hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-sticky" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+        </button>
+    </div>
+    <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+      <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li>
+          <a href="#" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >Home</a>
+        </li>
+        <li>
+          <a href="#about" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >About Us</a>
+        </li>
+       <li>
+          <a href="#services" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >Services</a>
+        </li>
+        <!-- <li>
+          <a href="#gallery" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >Works</a>
+        </li>
+        <li>
+          <a href="#faq" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >FAQ</a>
+        </li> -->
+        
+        <li>
+          <a href="./Register.html" class="block py-2 px-3 text-heading rounded hover:text-rose-900 transition md:hover:bg-transparent md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Registration</a>
+        </li>
+        <li>
+          <a href="./login.html" class="block py-2 px-3 text-heading rounded hover:text-rose-900 transition md:hover:text-rose-900 transition md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Login</a>
+        </li>
+        <li>
+          <a href="./booking.html" class="block py-2 px-3 text-heading rounded transition md:hover:bg-transparent md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Booking</a>
+        </li>
+        <li>
+          <a href="./contact.html" class="block py-2 px-3 text-heading rounded hover:text-rose-900 transition md:hover:bg-transparent md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Contact</a>
+        </li>
+        <li>
+            <button id="dropdownNvbarButton" data-dropdown-toggle="dropdownNavbar" class="flex items-center justify-between w-full py-2 px-3 rounded font-medium text-heading md:w-auto hover:text-rose-900 md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0">
+              More 
+              <svg class="w-4 h-4 ms-1.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"/></svg>
+          </button>
+          <!-- Dropdown menu -->
+          <div id="dropdownNavbar" class="z-10 hidden bg-stone-200 border rounded border-default-medium rounded-base shadow-lg w-44 ">
+              <ul class="p-2 text-sm text-body font-medium" aria-labelledby="dropdownNvbarButton">
+                <li>
+                  <a href="#upcoming-events" class="inline-flex items-center w-full p-2 hover:bg-rose-900 hover:text-heading rounded">Upcoming Events</a>
+                </li>
+                <li>
+                  <a href="#gallery" class="inline-flex items-center w-full p-2 hover:bg-rose-900 hover:text-heading rounded">Works</a>
+                </li>
+                <li>
+                  <a href="#faq" class="inline-flex items-center w-full p-2 hover:bg-rose-900 hover:text-heading rounded">FAQ</a>
+                </li>
+              </ul>
+          </div>
+        </li>
+        <li>
+           <button type="button" class="flex text-sm bg-neutral-primary rounded-full md:me-0 focus:ring-4 focus:ring-neutral-tertiary" id="user-menu-button" aria-expanded="false" data-dropdown-toggle="user-dropdown" data-dropdown-placement="bottom">
+        <span class="sr-only">Open user menu</span>
+        <img class="w-8 h-8 rounded-full" src="https://thumbsnap.com/i/75fdXf4B.jpg" alt="user photo">
+      </button>
+      <!-- Dropdown menu -->
+      <div class="z-50 hidden bg-rose-50 border border-default-medium rounded shadow-lg w-44" id="user-dropdown">
+        <div class="px-4 py-3 text-sm border-b border-default">
+          <span class="block text-heading font-medium">Nithya Das</span>
+          <span class="block text-body truncate">nithya123@gmail.com</span>
+        </div>
+        <ul class="p-2 text-sm text-body font-medium" aria-labelledby="user-menu-button">
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Dashboard</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Settings</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Earnings</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Sign out</a>
+          </li>
+        </ul>
+      </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+</header>  
+
+<!-- banner -->
+<section id="banner" class="relative min-h-screen w-full overflow-hidden bg-stone-950 flex items-center">
+  
+  <div class="absolute inset-0 w-full h-full">
+    <video loop muted autoplay  src="./asset/decore.mp4" class="w-full h-full object-cover "></video>
+    <div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-stone-950/90 via-stone-950/60 to-transparent"></div>
+  </div>
+
+  <div class="relative z-10 max-w-6xl mx-auto px-5 py-24 md:py-32 w-full text-start text-stone-100">
+    <div class="max-w-5xl">
+      
+      <p class="text-xs md:text-sm font-semibold tracking-wider text-olive-400 uppercase mb-4">
+        Your Event, Properly Written Into The Calendar.
+      </p>
+      
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold tracking-tight text-stone-50 leading-tight mb-6">
+        Every Gathering Deserves <span class="text-olive-400 font-sans font-medium">An Invitation</span> Worth Keeping.
+      </h1>
+      
+      <p class="text-sm md:text-base text-stone-300 leading-relaxed mb-10 max-w-xl">
+        Atelier<span class="text-olive-400 font-bold">C</span> Plans Birthday, Wedding, Shoots, Conferences And Workshop end-to-end—Venue, Vendor, Timeline, and The Small Details Guests Remember.
+      </p>
+      
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+        <a href="./booking.html" class="inline-block">
+          <button type="button" class="w-full sm:w-auto bg-stone-300/50 hover:bg-stone-200 hover:border-2 text-stone-950 font-medium px-6 py-3 rounded-lg shadow-md transition duration-300">
+            Start Your Booking
+          </button>
+        </a>
+        <a href="#services">
+        <button type="button" class="w-full sm:w-auto border border-olive-500/30 hover:border-olive-400 bg-olive-950/40 text-stone-200 hover:text-white font-medium px-6 py-3 rounded-lg transition duration-300 backdrop-blur-sm">
+          View Service
+        </button>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- About Section-->
+<section class="py-24 px-6 overflow-hidden" id="about">
+
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 items-center">
+    <div class="text-center md:text-left space-y-6">
+      <span class="about-badge text-sm font-bold text-rose-900">
+        The Creative Manifest
+      </span>
+      <h2 class="about-heading text-3xl sm:text-4xl lg:text-5xl font-normal text-stone-900 mt-1">
+        Planning, written down properly
+      </h2>
+      <p class="about-quote text-stone-800 text-lg sm:text-xl text-amber-600 max-w-xl mx-auto md:mx-0">
+        “We treat blank canvases as temporary realities.”
+      </p>
+
+      <p class="about-text text-stone-700">
+        At AtelierC, we don't believe in templates, and we definitely don't believe in checklists. 
+        Based in Kerala, we operate as an elite event design collective—part technical engineers, 
+        part visual storytellers. We take the raw emotion of a wedding, the high stakes of a corporate 
+        summit, or the electric energy of a festival night, and manifest them into meticulously staged living environments.
+      </p>
+
+      <p class="about-text text-stone-600 ">
+        Behind our breathtaking visual lines is a bulletproof operational rhythm. We map out 
+        every custom illumination cue, coordinate premium vendor grids, and anchor the backstage 
+        chaos into a single, flawless production runbook. We craft the stage, direct the moving pieces, 
+        and run the interference—leaving you entirely free to inhabit the magic.
+      </p>
+    </div>
+
+    <!-- Right Column: Overlapping Photo Cluster (Takes 1/2 width & Shifts Upward) -->
+    <div class=" relative h-[450px] sm:h-[550px] md:h-[500px] lg:h-[550px] w-full max-w-md sm:max-w-xl mx-auto md:mr-0 mt-6 md:mt-0">
+      
+      <!-- Image 1: Left Polaroid -->
+      <div class=" absolute top-[5%] left-[0%] w-[46%] aspect-[3/4] bg-white p-2 pb-6 sm:p-3 sm:pb-9 shadow-xl rounded-xs -rotate-6 transition duration-500 hover:z-50 hover:scale-105">
+        <img src="./asset/just-married.jpg" alt="Wedding Moments" class="w-full h-full object-cover filter brightness-95">
+      </div>
+
+      <!-- Image 2: Top Right -->
+      <div class=" absolute top-[0%] right-[2%] w-[50%] aspect-[4/3] bg-white p-2 pb-4 sm:p-3 sm:pb-6 shadow-lg rounded-xs rotate-4 transition duration-500 hover:z-50 hover:scale-105">
+        <img src="./asset/seminar.jpg" alt="Festival Energy" class="w-full h-full object-cover filter brightness-95">
+      </div>
+
+      <!-- Image 3: Center Mini Intersect -->
+      <div class=" absolute top-[30%] left-[36%] w-[38%] aspect-square bg-white p-2 pb-4 sm:p-3 sm:pb-6 shadow-md rounded-xs rotate-12 transition duration-500 hover:z-50 hover:scale-105">
+        <img src="./asset/wedding.jpg" alt="Traditional Staging" class="w-full h-full object-cover filter brightness-95">
+      </div>
+
+      <!-- Image 4: Bottom Left Forward Piece -->
+      <div class=" absolute bottom-[0%] left-[12%] w-[48%] aspect-[4/3] bg-white p-2.5 pb-6 sm:p-4 sm:pb-9 shadow-2xl rounded-xs -rotate-2 z-20 transition duration-500 hover:z-50 hover:scale-105">
+        <img src="./asset/save-the-date.jpg" alt="Corporate Summit Execution" class="w-full h-full object-cover filter brightness-95">
+      </div>
+
+      <!-- Image 5: Far Right Polaroid -->
+      <div class=" absolute bottom-[10%] right-[0%] w-[42%] aspect-[3/4] bg-white p-2 pb-6 sm:p-3 sm:pb-8 shadow-2xl rounded-xs rotate-6 z-30 transition duration-500 hover:z-50 hover:scale-105">
+        <img src="./asset/pre-wedding.jpg" alt="Custom Design Elements" class="w-full h-full object-cover filter brightness-95">
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- Services -->
+<section id="services" >
+  <div class="max-w-7xl mx-auto px-6 mt-20 md:px-8 py-12">
+    <h1 class="text-center text-3xl mb-10 font-bold"> Our Services</h1>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+      
+      <div class="group relative w-full h-[450px] rounded-2xl overflow-hidden bg-stone-900 shadow-xl cursor-pointer">
+        <img src="https://st3.depositphotos.com/1002111/14176/i/1600/depositphotos_141766842-stock-photo-happy-kids-birthday.jpg" 
+             class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" 
+             alt="Birthday Party Planning">
+        
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/40 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-500"></div>
+
+        <div class="absolute inset-0 flex flex-col justify-end p-6 z-10">
+          <div class="transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500 ease-out">
+            <h3 class="text-xl font-semibold text-stone-50 tracking-wide mb-3">
+              Birthday Party Planning
+            </h3>
+            <p class="text-sm text-stone-300 leading-relaxed line-clamp-4 mb-6 opacity-90">
+              Themes, decors, cakes and entertainment, scaled from a small home gathering to a full venue takeover.
+            </p>
+            <div class="opacity-0 group-hover:opacity-100 transition-all duration-500 ease-out transform translate-y-4 group-hover:translate-y-0">
+              <button data-modal-target="small-modal" data-modal-toggle="small-modal" class="inline-block text-center w-full bg-rose-900 text-stone-50 hover:bg-rose-800 font-medium text-sm py-3 rounded-xl transition-colors shadow-sm">
+                Learn more
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Small Modal -->
+<div id="small-modal" tabindex="-1" class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-[calc(100%-1rem)] max-h-full">
+    <div class="relative w-full max-w-md max-h-full">
+        <!-- Modal content -->
+        <div class="relative bg-stone-200 border border-default rounded-base shadow-sm p-4 md:p-6">
+            <!-- Modal header -->
+            <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading">
+                    Birthday Party Planning
+                </h3>
+                <button type="button" class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center" data-modal-hide="small-modal">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+                    <span class="sr-only">Close modal</span>
+                </button>
+            </div>
+            <!-- Modal body -->
+            <div class="space-y-4 md:space-y-6 py-4 md:py-6">
+                <p class="leading-relaxed text-body">
+                   Our comprehensive birthday planning services include theme conceptualization, venue decoration, customized cake arrangements, entertainment activities, games, music, photography, catering coordination, return gifts, and complete event supervision. From intimate family gatherings to large-scale venue celebrations, we ensure seamless execution so clients can focus on enjoying the special day while we handle the planning and logistics behind the scenes.
+                </p>
+            </div>
+            <!-- Modal footer -->
+            <div class="flex items-center border-t border-default space-x-4 pt-4 md:pt-5">
+                <a href="./booking.html">
+                <button data-modal-hide="small-modal" type="button" class="text-body bg-neutral-secondary-medium box-border border border-default-medium hover:bg-rose-900 hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Book Now</button>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+      <div class="group relative w-full h-[450px] rounded-2xl overflow-hidden bg-stone-900 shadow-xl cursor-pointer">
+        <img src="https://i.pinimg.com/originals/58/53/47/5853474e3c165e6cdc37af965450e7ef.jpg" 
+             class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" 
+             alt="Wedding Management">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/40 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-500"></div>
+        <div class="absolute inset-0 flex flex-col justify-end p-6 z-10">
+          <div class="transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500 ease-out">
+            <h3 class="text-xl font-semibold text-stone-50 tracking-wide mb-3">
+              Wedding Management
+            </h3>
+            <p class="text-sm text-stone-300 leading-relaxed line-clamp-4 mb-6 opacity-90">
+              Venue sourcing, vendor coordination, mehendi-to-reception scheduling, and a planner on call throughout.
+            </p>
+            <div class="opacity-0 group-hover:opacity-100 transition-all duration-500 ease-out transform translate-y-4 group-hover:translate-y-0">
+              <button data-modal-target="small-modal-1" data-modal-toggle="small-modal-1" class="inline-block text-center w-full bg-rose-900 text-stone-50 hover:bg-rose-800 font-medium text-sm py-3 rounded-xl transition-colors shadow-sm">
+                Learn more
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <!-- Small Modal -->
+<div id="small-modal-1" tabindex="-1" class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-[calc(100%-1rem)] max-h-full">
+    <div class="relative w-full max-w-md max-h-full">
+        <!-- Modal content -->
+        <div class="relative bg-stone-200 border border-default rounded-base shadow-sm p-4 md:p-6">
+            <!-- Modal header -->
+            <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading">
+                    Wedding Management
+                </h3>
+                <button type="button" class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center" data-modal-hide="small-modal-1">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+                    <span class="sr-only">Close modal</span>
+                </button>
+            </div>
+            <!-- Modal body -->
+            <div class="space-y-4 md:space-y-6 py-4 md:py-6">
+                <p class="leading-relaxed text-body">
+                  From engagement ceremonies and mehendi functions to sangeet nights, wedding ceremonies, and grand receptions, we provide complete end-to-end wedding planning solutions. Our services include venue selection, décor design, vendor coordination, guest management, catering supervision, entertainment planning, logistics management, hospitality services, and on-site event coordination. With careful attention to detail and professional execution, we create elegant and unforgettable wedding experiences that exceed expectations.
+                </p>
+            </div>
+            <!-- Modal footer -->
+            <div class="flex items-center border-t border-default space-x-4 pt-4 md:pt-5">
+                <a href="./booking.html">
+                <button data-modal-hide="small-modal" type="button" class="text-body bg-neutral-secondary-medium box-border border border-default-medium hover:bg-rose-900 hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Book Now</button>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+      <div class="group relative w-full h-[450px] rounded-2xl overflow-hidden bg-stone-900 shadow-xl cursor-pointer">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.MRlbYHxkQFcKg-bJgI3l1QHaJQ?r=0&cb=thfc1falcon2&w=720&h=900&rs=1&pid=ImgDetMain&o=7&rm=3" 
+             class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" 
+             alt="Photography Services">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/40 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-500"></div>
+        <div class="absolute inset-0 flex flex-col justify-end p-6 z-10">
+          <div class="transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500 ease-out">
+            <h3 class="text-xl font-semibold text-stone-50 tracking-wide mb-3">
+              Photography Services
+            </h3>
+            <p class="text-sm text-stone-300 leading-relaxed line-clamp-4 mb-6 opacity-90">
+              Candid and traditional coverage for portraits, pre-wedding shoots, and full-day event documentation.
+            </p>
+            <div class="opacity-0 group-hover:opacity-100 transition-all duration-500 ease-out transform translate-y-4 group-hover:translate-y-0">
+              <button data-modal-target="small-modal-2" data-modal-toggle="small-modal-2" class="inline-block text-center w-full bg-rose-900 text-stone-50 hover:bg-rose-800 font-medium text-sm py-3 rounded-xl transition-colors shadow-sm">
+                Learn more
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+          <!-- Small Modal -->
+<div id="small-modal-2" tabindex="-1" class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-[calc(100%-1rem)] max-h-full">
+    <div class="relative w-full max-w-md max-h-full">
+        <!-- Modal content -->
+        <div class="relative bg-stone-200 border border-default rounded-base shadow-sm p-4 md:p-6">
+            <!-- Modal header -->
+            <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading">
+                    Photography Services
+                </h3>
+                <button type="button" class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center" data-modal-hide="small-modal-2">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+                    <span class="sr-only">Close modal</span>
+                </button>
+            </div>
+            <!-- Modal body -->
+            <div class="space-y-4 md:space-y-6 py-4 md:py-6">
+                <p class="leading-relaxed text-body">
+                 Our photography solutions include event photography, wedding coverage, birthday celebrations, pre-wedding shoots, family portraits, corporate event documentation, drone photography, and cinematic videography. We also provide professional editing, color grading, album design, and digital gallery delivery to ensure clients receive timeless keepsakes that they can treasure for years to come. Every frame is carefully crafted to reflect the atmosphere and emotions of the occasion.
+                </p>
+            </div>
+            <!-- Modal footer -->
+            <div class="flex items-center border-t border-default space-x-4 pt-4 md:pt-5">
+                <a href="./booking.html">
+                <button data-modal-hide="small-modal" type="button" class="text-body bg-neutral-secondary-medium box-border border border-default-medium hover:bg-rose-900 hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Book Now</button>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+      <div class="group relative w-full h-[450px] rounded-2xl overflow-hidden bg-stone-900 shadow-xl cursor-pointer">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.cLXsLIuDyI3q47voRPqWdgHaHa?r=0&cb=thfc1falcon2&w=550&h=550&rs=1&pid=ImgDetMain&o=7&rm=3" 
+             class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" 
+             alt="Corporate Event Management">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/40 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-500"></div>
+        <div class="absolute inset-0 flex flex-col justify-end p-6 z-10">
+          <div class="transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500 ease-out">
+            <h3 class="text-xl font-semibold text-stone-50 tracking-wide mb-3">
+              Corporate Event Management
+            </h3>
+            <p class="text-sm text-stone-300 leading-relaxed line-clamp-4 mb-6 opacity-90">
+              Conferences, product launches, and offsites with AV, catering and registration handled end-to-end.
+            </p>
+            <div class="opacity-0 group-hover:opacity-100 transition-all duration-500 ease-out transform translate-y-4 group-hover:translate-y-0">
+              <button data-modal-target="small-modal-3" data-modal-toggle="small-modal-3" class="inline-block text-center w-full bg-rose-900 text-stone-50 hover:bg-rose-800 font-medium text-sm py-3 rounded-xl transition-colors shadow-sm">
+                Learn more
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+                <!-- Small Modal -->
+<div id="small-modal-3" tabindex="-1" class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-[calc(100%-1rem)] max-h-full">
+    <div class="relative w-full max-w-md max-h-full">
+        <!-- Modal content -->
+        <div class="relative bg-stone-200 border border-default rounded-base shadow-sm p-4 md:p-6">
+            <!-- Modal header -->
+            <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading">
+                    Corporate Event Management
+                </h3>
+                <button type="button" class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center" data-modal-hide="small-modal-3">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+                    <span class="sr-only">Close modal</span>
+                </button>
+            </div>
+            <!-- Modal body -->
+            <div class="space-y-4 md:space-y-6 py-4 md:py-6">
+                <p class="leading-relaxed text-body">
+                 Our team manages conferences, seminars, product launches, award ceremonies, networking events, annual meetings, exhibitions, team-building activities, and business celebrations. Services include venue sourcing, registration management, audiovisual setup, stage design, branding implementation, catering coordination, guest hospitality, and event logistics. By handling every operational detail with precision, we enable organizations to focus on their goals while we ensure a seamless and professional event experience.
+                </p>
+            </div>
+            <!-- Modal footer -->
+            <div class="flex items-center border-t border-default space-x-4 pt-4 md:pt-5">
+                <a href="./booking.html">
+                <button data-modal-hide="small-modal" type="button" class="text-body bg-neutral-secondary-medium box-border border border-default-medium hover:bg-rose-900 hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Book Now</button>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+      <div class="group relative w-full h-[450px] rounded-2xl overflow-hidden bg-stone-900 shadow-xl cursor-pointer">
+        <img src="https://img.freepik.com/premium-photo/teacher-imparting-software-engineering-wisdom-diverse-university-students-dynamic-classroom_1120246-372.jpg" 
+             class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" 
+             alt="Workshops & Seminars">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/40 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-500"></div>
+        <div class="absolute inset-0 flex flex-col justify-end p-6 z-10">
+          <div class="transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500 ease-out">
+            <h3 class="text-xl font-semibold text-stone-50 tracking-wide mb-3">
+              Workshops & Seminars
+            </h3>
+            <p class="text-sm text-stone-300 leading-relaxed line-clamp-4 mb-6 opacity-90">
+              Room layouts, registration desks, speaker logistics and materials for sessions of any size.
+            </p>
+            <div class="opacity-0 group-hover:opacity-100 transition-all duration-500 ease-out transform translate-y-4 group-hover:translate-y-0">
+              <button data-modal-target="small-modal-4" data-modal-toggle="small-modal-4" class="inline-block text-center w-full bg-rose-900 text-stone-50 hover:bg-rose-800 font-medium text-sm py-3 rounded-xl transition-colors shadow-sm">
+                Learn more
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+         <!-- Small Modal -->
+<div id="small-modal-4" tabindex="-1" class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-[calc(100%-1rem)] max-h-full">
+    <div class="relative w-full max-w-md max-h-full">
+        <!-- Modal content -->
+        <div class="relative bg-stone-200 border border-default rounded-base shadow-sm p-4 md:p-6">
+            <!-- Modal header -->
+            <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading">
+                    Workshops & Seminars
+                </h3>
+                <button type="button" class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center" data-modal-hide="small-modal-4">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+                    <span class="sr-only">Close modal</span>
+                </button>
+            </div>
+            <!-- Modal body -->
+            <div class="space-y-4 md:space-y-6 py-4 md:py-6">
+                <p class="leading-relaxed text-body">
+                 Our services cover venue preparation, seating arrangements, attendee registration, speaker coordination, presentation support, audiovisual systems, branding materials, event scheduling, technical assistance, and participant management. We work closely with organizers to ensure smooth event flow, allowing speakers and attendees to focus on learning, collaboration, and meaningful interactions. Our objective is to create a professional atmosphere that enhances knowledge exchange and participant satisfaction.
+                </p>
+            </div>
+            <!-- Modal footer -->
+            <div class="flex items-center border-t border-default space-x-4 pt-4 md:pt-5">
+                <a href="./booking.html">
+                <button data-modal-hide="small-modal" type="button" class="text-body bg-neutral-secondary-medium box-border border border-default-medium hover:bg-rose-900 hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Book Now</button>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+  <div class="group relative w-full h-[450px] rounded-2xl overflow-hidden bg-stone-900 shadow-xl cursor-pointer">
+        <img src="https://thumbsnap.com/i/xaSgjpbn.jpg" 
+             class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" 
+             alt="Workshops & Seminars">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/40 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-500"></div>
+        <div class="absolute inset-0 flex flex-col justify-end p-6 z-10">
+          <div class="transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500 ease-out">
+            <h3 class="text-xl font-semibold text-stone-50 tracking-wide mb-3">
+                 DJ & Entertainment Services
+            </h3>
+            <p class="text-sm text-stone-300 leading-relaxed line-clamp-4 mb-6 opacity-90">
+              Live music, professional DJs, premium sound systems, lighting effects, and crowd-engaging entertainment tailored for unforgettable celebrations.
+            </p>
+            <div class="opacity-0 group-hover:opacity-100 transition-all duration-500 ease-out transform translate-y-4 group-hover:translate-y-0">
+             <button data-modal-target="small-modal-5" data-modal-toggle="small-modal-5" class="inline-block text-center w-full bg-rose-900 text-stone-50 hover:bg-rose-800 font-medium text-sm py-3 rounded-xl transition-colors shadow-sm">
+                Learn more
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <!-- Small Modal -->
+<div id="small-modal-5" tabindex="-1" class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-[calc(100%-1rem)] max-h-full">
+    <div class="relative w-full max-w-md max-h-full">
+        <!-- Modal content -->
+        <div class="relative bg-stone-200 border border-default rounded-base shadow-sm p-4 md:p-6">
+            <!-- Modal header -->
+            <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading">
+                  DJ & Entertainment Services
+                </h3>
+                <button type="button" class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center" data-modal-hide="small-modal-5">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+                    <span class="sr-only">Close modal</span>
+                </button>
+            </div>
+            <!-- Modal body -->
+            <div class="space-y-4 md:space-y-6 py-4 md:py-6">
+                <p class="leading-relaxed text-body">
+                Our professional DJs provide customized playlists, live mixing, crowd interaction, and music selection that perfectly matches the event's theme and atmosphere. In addition to DJ services, we offer premium sound systems, dynamic lighting arrangements, dance floor setups, stage effects, and entertainment coordination. Whether it's a wedding reception, birthday party, corporate celebration, or private gathering, we create an energetic environment that keeps guests engaged and ensures the event remains memorable long after it concludes.
+                </p>
+            </div>
+            <!-- Modal footer -->
+            <div class="flex items-center border-t border-default space-x-4 pt-4 md:pt-5">
+                <a href="./booking.html">
+                <button data-modal-hide="small-modal" type="button" class="text-body bg-neutral-secondary-medium box-border border border-default-medium hover:bg-rose-900 hover:text-heading focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Book Now</button>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Gallery Section -->
+<section class="pt-28 pb-16" id="gallery">
+  
+  <div class="max-w-6xl mx-auto px-6 mb-12 text-left md:text-left">
+    <p class="text-4xl md:text-5xl font-semibold text-rose-900 mb-2">Your Moments...perfectly captured</p>
+  </div>
+<!-- Videos -->
+ <div class="mt-8 mb-10">
+  <p class="text-center text-lg text-stone-600"><span class="font-bold">Stories in Motion</span> > Step inside our world. Watch how we transform blank canvases into high-fidelity experiential realities.</p>
+ </div>
+  <div class="max-w-6xl mx-auto px-4 mb-16">
+    <!-- video 1-->
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 md:hidden">
+      <div class="group relative h-64 rounded-2xl overflow-hidden  shadow-lg cursor-pointer">
+        <video loop muted autoplay src="./asset/victor-jessica.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Victor & Jessica's Wedding</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">A luxurious destination beach wedding executed flawlessly with floral staging and custom illumination pipelines.</p>
+        </div>
+      </div>
+      <!-- video 2 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <video loop muted autoplay src="./asset/potery.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Pottery Workshop</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">An immersive corporate team-building pottery workshop bringing creative hands-on coordination to life.</p>
+        </div>
+      </div>
+      <!-- video 3 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <video loop muted autoplay src="./asset/birthday.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Rhea's 1st Birthday</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">A pastel dreamscape magical theme arrangement featuring customized children activity pavilions and interactive play areas.</p>
+        </div>
+      </div>
+      <!-- video 4 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <video loop muted autoplay src="./asset/meeting.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Samsung Annual Meeting</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">High-fidelity multi-camera broadcasting and staging setup crafted cleanly for modern corporate executive assemblies.</p>
+        </div>
+      </div>
+      <!-- video 5 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <video loop muted autoplay src="./asset/prewed.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Pre-Wedding Shoot</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">Cinematic romantic portfolio captures across serene morning hillsides using advanced stabilizer drone sweeps.</p>
+        </div>
+      </div>
+      <!-- video 6 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <video loop muted autoplay src="./asset/joshua-sylvia.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Joshua & Sylvia's Wedding</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">A grand traditional chapel union followed by a sophisticated evening ballroom gala with live band integration.</p>
+        </div>
+      </div>
+    </div>
+<!-- Video Responsiveness -->
+    <div class="hidden md:flex flex-row w-full h-[450px] gap-2 overflow-hidden rounded-xl">
+      <div class="group relative flex-1 hover:flex-[3.5] transition-all duration-500 ease-in-out cursor-pointer overflow-hidden h-full">
+        <video loop muted autoplay src="./asset/victor-jessica.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Victor & Jessica's Wedding</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">A luxurious destination beach wedding executed flawlessly with floral staging and custom illumination pipelines.</p>
+        </div>
+      </div>
+      <div class="group relative flex-1 hover:flex-[3.5] transition-all duration-500 ease-in-out cursor-pointer overflow-hidden h-full">
+        <video loop muted autoplay src="./asset/potery.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Pottery Workshop</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">An immersive corporate team-building pottery workshop bringing creative hands-on coordination to life.</p>
+        </div>
+      </div>
+      <div class="group relative flex-1 hover:flex-[3.5] transition-all duration-500 ease-in-out cursor-pointer overflow-hidden h-full">
+        <video loop muted autoplay src="./asset/birthday.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Rhea's 1st Birthday</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">A pastel dreamscape magical theme arrangement featuring customized children activity pavilions and interactive play areas.</p>
+        </div>
+      </div>
+      <div class="group relative flex-1 hover:flex-[3.5] transition-all duration-500 ease-in-out cursor-pointer overflow-hidden h-full">
+        <video loop muted autoplay src="./asset/meeting.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Samsung Meeting</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">High-fidelity multi-camera broadcasting and staging setup crafted cleanly for modern corporate executive assemblies.</p>
+        </div>
+      </div>
+      <div class="group relative flex-1 hover:flex-[3.5] transition-all duration-500 ease-in-out cursor-pointer overflow-hidden h-full">
+        <video loop muted autoplay src="./asset/prewed.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Pre-Wedding Shoot</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">Cinematic romantic portfolio captures across serene morning hillsides using advanced stabilizer drone sweeps.</p>
+        </div>
+      </div>
+      <div class="group relative flex-1 hover:flex-[3.5] transition-all duration-500 ease-in-out cursor-pointer overflow-hidden h-full">
+        <video loop muted autoplay src="./asset/joshua-sylvia.mp4" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Joshua & Sylvia's Wedding</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">A grand traditional chapel union followed by a sophisticated evening ballroom gala with live band integration.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Images -->
+   <div class="mt-8 mb-10">
+  <p class="text-center text-lg text-stone-600"><Span class="font-bold">The Look Book</Span> > Every frame holds a story. Explore the timeless aesthetics and vibrant design lines crafted uniquely for each client.</p>
+ </div>
+  <div class="max-w-6xl mx-auto px-4">
+    <!--img 1 -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 md:hidden">
+      <div class="group relative h-64 rounded-2xl overflow-hidden shadow-lg cursor-pointer">
+        <img src="./asset/dj-party.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="DJ Party">
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">DJ Party Night</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">High-octane club concert lighting design integrated with powerful acoustic array system distribution setups.</p>
+        </div>
+      </div>
+      <!-- img 2 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <img src="./asset/students.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Robotics Workshop">
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Robotics Workshop</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">Educational tech seminar panels arranged cleanly to accommodate interactive presentation workstations.</p>
+        </div>
+      </div>
+      <!-- img 3 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <img src="./asset/baby-bday.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Birthday">
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Anishka's 2nd Birthday</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">Whimsical playground balloon styling arrangements tailored completely around family venue requirements.</p>
+        </div>
+      </div>
+      <!-- img 4 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <img src="./asset/just-married.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Wedding">
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Noah & Natasha's Wedding</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">Classic premium glasshouse wedding setups highlighting boutique dining layouts and floral runners.</p>
+        </div>
+      </div>
+      <!-- img 5 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <img src="./asset/girl-bday.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Birthday">
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Victoria's 8th Birthday</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">Vibrant animated neon wonderland configuration engineered to elevate kids high-energy social parties.</p>
+        </div>
+      </div>
+      <!-- img 6 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <img src="./asset/marriage.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Marriage">
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Jithin & Varsha's Marriage</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">Exquisite traditional temple aesthetics blended with contemporary mandap geometric architecture lines.</p>
+        </div>
+      </div>
+      <!-- img 7 -->
+      <div class="group relative h-64 rounded-2xl overflow-hidden bg-stone-900 shadow-lg cursor-pointer">
+        <img src="./asset/seminar.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Seminar">
+       
+        <div class="absolute bottom-0 left-0 right-0 p-5 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-lg font-bold text-stone-50 tracking-tight">Tech Seminar Panel</h3>
+          <p class="text-xs text-stone-300 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 line-clamp-2">Sleek multi-tiered theater seating layout built seamlessly for global development networking conferences.</p>
+        </div>
+      </div>
+    </div>
+<!-- Image responsiveness -->
+    <style>
+      @media (min-width: 768px) {
+        .desktop-accordion > div { flex: 1; transition: flex 0.5s ease-in-out; }
+        .desktop-accordion > div:hover { flex: 3.5; }
+      }
+    </style>
+    <div class="hidden md:flex flex-row w-full h-[450px] gap-2 overflow-hidden rounded-xl desktop-accordion">
+      <div class="group relative cursor-pointer overflow-hidden h-full rounded-lg">
+        <img src="./asset/dj-party.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="DJ Party">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">DJ Party Night</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">High-octane club concert lighting design integrated with powerful acoustic array system distribution setups.</p>
+        </div>
+      </div>
+      <div class="group relative cursor-pointer overflow-hidden h-full rounded-lg">
+        <img src="./asset/students.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Robotics Workshop">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Robotics Workshop</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">Educational tech seminar panels arranged cleanly to accommodate interactive presentation workstations.</p>
+        </div>
+      </div>
+      <div class="group relative cursor-pointer overflow-hidden h-full rounded-lg">
+        <img src="./asset/baby-bday.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Birthday">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Anishka's 2nd Birthday</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">Whimsical playground balloon styling arrangements tailored completely around family venue requirements.</p>
+        </div>
+      </div>
+      <div class="group relative cursor-pointer overflow-hidden h-full rounded-lg">
+        <img src="./asset/just-married.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Wedding">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Noah & Natasha's Wedding</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">Classic premium glasshouse wedding setups highlighting boutique dining layouts and floral runners.</p>
+        </div>
+      </div>
+      <div class="group relative cursor-pointer overflow-hidden h-full rounded-lg">
+        <img src="./asset/girl-bday.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Birthday">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Victoria's 8th Birthday</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">Vibrant animated neon wonderland configuration engineered to elevate kids high-energy social parties.</p>
+        </div>
+      </div>
+      <div class="group relative cursor-pointer overflow-hidden h-full rounded-lg">
+        <img src="./asset/marriage.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Marriage">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Jithin & Varsha's Marriage</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">Exquisite traditional temple aesthetics blended with contemporary mandap geometric architecture lines.</p>
+        </div>
+      </div>
+      <div class="group relative cursor-pointer overflow-hidden h-full rounded-lg">
+        <img src="./asset/seminar.jpg" class="absolute inset-0 w-full h-full object-cover filter brightness-75 group-hover:brightness-50 transition duration-500" alt="Seminar">
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+          <h3 class="text-xl font-bold text-stone-50 tracking-tight whitespace-nowrap">Tech Seminar</h3>
+          <p class="text-sm text-stone-200 mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">Sleek multi-tiered theater seating layout built seamlessly for global development networking conferences.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Price cards -->
+<section id="pricing" class="py-16  overflow-hidden">
+  <div class="max-w-6xl mx-auto px-4">
+    
+    <div class="mb-12 pricing-header">
+      <span class="pricing-badge text-xs font-bold uppercase tracking-widest text-amber-600 block mb-2">Packages</span>
+      <h2 class="pricing-heading text-3xl md:text-4xl font-serif font-semibold text-stone-900">Simple, transparent pricing</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+      
+      <!-- Card 1: Essentials -->
+      <div class="price-card bg-white p-8 border-2 border-rose-900 rounded-xl shadow-sm" style="will-change: transform;">
+        <h3 class="text-xl font-semibold text-stone-800 mb-4">Essentials</h3>
+        <div class="mb-1 price-amount">
+          <span class="text-3xl font-bold text-rose-900">₹25,000</span>
+        </div>
+        <p class="text-xs text-stone-500 mb-6">per event, up to 50 guests</p>
+        
+        <ul class="space-y-3 text-sm text-stone-600 border-t border-stone-100 pt-6">
+          <li class="price-feature flex items-center gap-2">
+            <i class="fa-solid fa-check text-xs text-stone-400"></i>
+            <span>Venue shortlisting</span>
+          </li>
+          <li class="price-feature flex items-center gap-2">
+            <i class="fa-solid fa-check text-xs text-stone-400"></i>
+            <span>Decor & seating plan</span>
+          </li>
+          <li class="price-feature flex items-center gap-2">
+            <i class="fa-solid fa-check text-xs text-stone-400"></i>
+            <span>Day-of coordinator</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Card 2: Signature (Popular) -->
+      <div class="price-card price-card--popular relative bg-white p-8 border-2 border-amber-300 rounded-xl shadow-md" style="will-change: transform;">
+        <span class="popular-badge absolute -top-3 right-6 bg-amber-500 text-[10px] font-bold text-white uppercase tracking-wider px-3 py-1 rounded-md shadow-sm">
+          Popular
+        </span>
+        <!-- shimmer overlay -->
+        <div class="shimmer-line pointer-events-none absolute inset-0 rounded-xl overflow-hidden">
+          <div class="shimmer-beam"></div>
+        </div>
+
+        <h3 class="text-xl font-semibold text-stone-800 mb-4">Signature</h3>
+        <div class="mb-1 price-amount">
+          <span class="text-3xl font-bold text-rose-900">₹65,000</span>
+        </div>
+        <p class="text-xs text-stone-500 mb-6">per event, up to 150 guests</p>
+        
+        <ul class="space-y-3 text-sm text-stone-600 border-t border-stone-100 pt-6">
+          <li class="price-feature flex items-center gap-2">
+            <i class="fa-solid fa-check text-xs text-stone-400"></i>
+            <span>Everything in Essentials</span>
+          </li>
+          <li class="price-feature flex items-center gap-2">
+            <i class="fa-solid fa-check text-xs text-stone-400"></i>
+            <span>Catering coordination</span>
+          </li>
+          <li class="price-feature flex items-center gap-2">
+            <i class="fa-solid fa-check text-xs text-stone-400"></i>
+            <span>Photography (4 hrs)</span>
+          </li>
+          <li class="price-feature flex items-center gap-2">
+            <i class="fa-solid fa-check text-xs text-stone-400"></i>
+            <span>Custom invitations</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Card 3: Grand -->
+      <div class="price-card bg-white p-8 border-2 border-rose-900 rounded-xl shadow-sm" style="will-change: transform;">
+        <h3 class="text-xl font-semibold text-stone-800 mb-4">Grand</h3>
+        <div class="mb-1 price-amount">
+          <span class="text-3xl font-bold text-rose-900">Custom</span>
+        </div>
+        <p class="text-xs text-stone-500 mb-6">large weddings & conferences</p>
+        
+        <ul class="space-y-3 text-sm text-stone-600 border-t border-stone-100 pt-6">
+          <li class="price-feature flex items-center gap-2">
+            <i class="fa-solid fa-check text-xs text-stone-400"></i>
+            <span>Multi-day scheduling</span>
+          </li>
+          <li class="price-feature flex items-center gap-2">
+            <i class="fa-solid fa-check text-xs text-stone-400"></i>
+            <span>Full vendor management</span>
+          </li>
+          <li class="price-feature flex items-center gap-2">
+            <i class="fa-solid fa-check text-xs text-stone-400"></i>
+            <span>On-site team coordination</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- testimonials -->
+ <section class="testimonial-section py-24 ">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="text-center mb-16">
+        
+
+            <h2 class="testimonial-heading text-5xl font-bold mt-4">
+                What Our Clients Say
+            </h2>
+
+            <p class="testimonial-text mt-4 max-w-2xl mx-auto">
+                We take pride in creating unforgettable experiences. Here's what our happy clients have to say about our event management services.
+            </p>
+        </div>
+
+        <!-- Testimonials Slider -->
+        <div class="overflow-hidden relative">
+
+            <div class="flex gap-6 w-max animate-testimonial-scroll">
+
+                <!-- Card 1 -->
+                <div class="testimonial-card w-[350px] rounded-xl p-6 shadow-lg flex-shrink-0">
+
+                    <div class="flex items-center mb-4">
+                        <img
+                            src="https://images.pexels.com/photos/33342192/pexels-photo-33342192.jpeg"
+                            alt="Sarah Johnson"
+                            class="w-12 h-12 rounded-full">
+
+                        <div class="ml-3">
+                            <h5 class="font-semibold text-lg">
+                                Sarah Johnson
+                            </h5>
+                            <span class="text-sm opacity-70">
+                                Wedding Client
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="text-yellow-400 text-lg mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "The team exceeded all our expectations. Our wedding was beautifully organized, and every detail was handled perfectly."
+                    </p>
+
+                </div>
+
+                <!-- Card 2 -->
+                <div class="testimonial-card w-[350px] rounded-xl p-6 shadow-lg flex-shrink-0">
+
+                    <div class="flex items-center mb-4">
+                        <img
+                            src="https://images.pexels.com/photos/17325212/pexels-photo-17325212.jpeg"
+                            alt="Michael Brown"
+                            class="w-12 h-12 rounded-full">
+
+                        <div class="ml-3">
+                            <h5 class="font-semibold text-lg">
+                                Christi Jhon
+                            </h5>
+                            <span class="text-sm opacity-70">
+                                Corporate Client
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="text-yellow-400 text-lg mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "Our corporate conference was executed flawlessly. The team was professional, creative, and highly responsive."
+                    </p>
+
+                </div>
+
+                <!-- Card 3 -->
+                <div class="testimonial-card w-[350px] rounded-xl p-6 shadow-lg flex-shrink-0">
+
+                    <div class="flex items-center mb-4">
+                        <img
+                            src="https://images.pexels.com/photos/19155557/pexels-photo-19155557.jpeg"
+                            alt="David Wilson"
+                            class="w-12 h-12 rounded-full">
+
+                        <div class="ml-3">
+                            <h5 class="font-semibold text-lg">
+                                David Wilson
+                            </h5>
+                            <span class="text-sm opacity-70">
+                                Festival Organizer
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="text-yellow-400 text-lg mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "From planning to execution, everything was perfect. Our music festival attracted record attendance and rave reviews."
+                    </p>
+
+                </div>
+
+                <!-- Duplicate Cards for Seamless Infinite Loop -->
+
+                <div class="testimonial-card w-[350px] rounded-xl p-6 shadow-lg flex-shrink-0">
+
+                    <div class="flex items-center mb-4">
+                        <img
+                            src="https://images.pexels.com/photos/20092255/pexels-photo-20092255.jpeg"
+                            alt="Sarah Johnson"
+                            class="w-12 h-12 rounded-full">
+
+                        <div class="ml-3">
+                            <h5 class="font-semibold text-lg">
+                                Sourav Raj
+                            </h5>
+                            <span class="text-sm opacity-70">
+                                Wedding Client
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="text-yellow-400 text-lg mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "The team exceeded all our expectations. Our wedding was beautifully organized, and every detail was handled perfectly."
+                    </p>
+
+                </div>
+
+                <div class="testimonial-card w-[350px] rounded-xl p-6 shadow-lg flex-shrink-0">
+
+                    <div class="flex items-center mb-4">
+                        <img
+                            src="https://images.pexels.com/photos/34174728/pexels-photo-34174728.jpeg"
+                            alt="Michael Brown"
+                            class="w-12 h-12 rounded-full">
+
+                        <div class="ml-3">
+                            <h5 class="font-semibold text-lg">
+                                Mikhael PI
+                            </h5>
+                            <span class="text-sm opacity-70">
+                                Corporate Client
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="text-yellow-400 text-lg mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "Our corporate conference was executed flawlessly. The team was professional, creative, and highly responsive."
+                    </p>
+
+                </div>
+
+                <div class="testimonial-card w-[350px] rounded-xl p-6 shadow-lg flex-shrink-0">
+
+                    <div class="flex items-center mb-4">
+                        <img
+                            src="https://images.pexels.com/photos/36400316/pexels-photo-36400316.jpeg"
+                            alt="David Wilson"
+                            class="w-12 h-12 rounded-full">
+
+                        <div class="ml-3">
+                            <h5 class="font-semibold text-lg">
+                                Don Bakker
+                            </h5>
+                            <span class="text-sm opacity-70">
+                                Festival Organizer
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="text-yellow-400 text-lg mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "From planning to execution, everything was perfect. Our music festival attracted record attendance and rave reviews."
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+<!-- 
+      <style>
+
+
+.testimonial-section {
+    background: #000000;
+    transition: background 0.4s ease;
+}
+
+.testimonial-heading {
+    color: #ffffff;
+}
+
+.testimonial-text {
+    color: #9ca3af;
+}
+
+.testimonial-card {
+    background: #ffffff;
+    color: #111827;
+    border: 1px solid #e5e7eb;
+}
+
+
+@media (prefers-color-scheme: dark) {
+
+    .testimonial-section {
+        background: #ffffff;
+    }
+
+    .testimonial-heading {
+        color: #111827;
+    }
+
+    .testimonial-text {
+        color: #6b7280;
+    }
+
+    .testimonial-card {
+        background: #100d0d;
+        color: #ffffff;
+        border: 1px solid #374151;
+    }
+
+}
+
+
+
+@keyframes testimonialScroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.animate-testimonial-scroll {
+    animation: testimonialScroll 15s linear infinite;
+}
+
+.animate-testimonial-scroll:hover {
+    animation-play-state: paused;
+}
+
+</style> -->
+
+</section>
+
+<!-- upcoming -->
+<section class="max-w-6xl mx-auto px-4 py-16" id="upcoming-events" style="background: transparent !important;">
+  <div class="text-center max-w-xl mx-auto mb-16" style="background: transparent !important;">
+    <h1 class="text-3xl font-serif font-bold tracking-tight text-stone-900 mb-2">Upcoming Events</h1>
+    <p class="text-sm text-stone-500 font-sans">Click on any heart to preview the event details and venue space.</p>
+  </div>
+
+  <style>
+    dialog[open] {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      margin: 0;
+    }
+    dialog::backdrop {
+      background: rgba(28, 25, 23, 0.45);
+      backdrop-filter: blur(4px);
+    }
+    .heart-btn {
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .heart-btn:hover {
+      transform: scale(1.25);
+    }
+  </style>
+
+  <div class="relative w-full mx-auto" style="background: transparent !important;">
+    
+    <div class="block md:hidden relative pl-4 pr-2 space-y-12" style="background: transparent !important;">
+      <div class="absolute left-[111px] top-2 bottom-2 w-[2px] bg-stone-300 pointer-events-none"></div>
+
+      <div class="flex items-center justify-start relative text-left" style="background: transparent !important;">
+        <span class="text-xs font-serif font-bold text-stone-900 w-20 text-right pr-4 shrink-0">7 July 2026</span>
+        <button onclick="document.getElementById('modal-wedding').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center z-10 cursor-pointer select-none">❤️</button>
+        <span class="text-xs font-sans font-medium text-stone-600 leading-tight pl-4">Anand & Meera's Wedding</span>
+      </div>
+
+      <div class="flex items-center justify-start relative text-left" style="background: transparent !important;">
+        <span class="text-xs font-serif font-bold text-stone-900 w-20 text-right pr-4 shrink-0">11 July 2026</span>
+        <button onclick="document.getElementById('modal-birthday').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center z-10 cursor-pointer select-none">❤️</button>
+        <span class="text-xs font-sans font-medium text-stone-600 leading-tight pl-4">Aanya Turns Seven</span>
+      </div>
+
+      <div class="flex items-center justify-start relative text-left" style="background: transparent !important;">
+        <span class="text-xs font-serif font-bold text-stone-900 w-20 text-right pr-4 shrink-0">14 July 2026</span>
+        <button onclick="document.getElementById('modal-monsoon').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center z-10 cursor-pointer select-none">❤️</button>
+        <span class="text-xs font-sans font-medium text-stone-600 leading-tight pl-4">Monsoon Portrait Shoot</span>
+      </div>
+
+      <div class="flex items-center justify-start relative text-left" style="background: transparent !important;">
+        <span class="text-xs font-serif font-bold text-stone-900 w-20 text-right pr-4 shrink-0">19 July 2026</span>
+        <button onclick="document.getElementById('modal-tech').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center z-10 cursor-pointer select-none">❤️</button>
+        <span class="text-xs font-sans font-medium text-stone-600 leading-tight pl-4">Nimbus Tech Meet</span>
+      </div>
+
+      <div class="flex items-center justify-start relative text-left" style="background: transparent !important;">
+        <span class="text-xs font-serif font-bold text-stone-900 w-20 text-right pr-4 shrink-0">22 July 2026</span>
+        <button onclick="document.getElementById('modal-design').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center z-10 cursor-pointer select-none">❤️</button>
+        <span class="text-xs font-sans font-medium text-stone-600 leading-tight pl-4">Design System Workshop</span>
+      </div>
+
+      <div class="flex items-center justify-start relative text-left" style="background: transparent !important;">
+        <span class="text-xs font-serif font-bold text-stone-900 w-20 text-right pr-4 shrink-0">28 July 2026</span>
+        <button onclick="document.getElementById('modal-acoustic').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center z-10 cursor-pointer select-none">❤️</button>
+        <span class="text-xs font-sans font-medium text-stone-600 leading-tight pl-4">Acoustic Sunset Session</span>
+      </div>
+    </div>
+
+
+    <div class="hidden md:block relative max-w-5xl mx-auto w-full px-4" style="background: transparent !important;">
+      
+      <div class="absolute left-6 right-6 top-[42px] h-[2px] bg-stone-900 pointer-events-none z-0"></div>
+
+      <div class="relative grid grid-cols-6 gap-x-8 gap-y-4 z-10" style="background: transparent !important;">
+        
+        <div class="flex flex-col items-center text-center" style="background: transparent !important;">
+          <span class="text-xs font-serif font-bold text-stone-900 whitespace-nowrap mb-3">7 July 2026</span>
+          <button onclick="document.getElementById('modal-wedding').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center cursor-pointer select-none mb-3">❤️</button>
+          <span class="text-[11px] font-sans font-medium text-stone-600 leading-normal max-w-[130px]">Anand & Meera's Wedding</span>
+        </div>
+
+        <div class="flex flex-col items-center text-center" style="background: transparent !important;">
+          <span class="text-xs font-serif font-bold text-stone-900 whitespace-nowrap mb-3">11 July 2026</span>
+          <button onclick="document.getElementById('modal-birthday').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center cursor-pointer select-none mb-3">❤️</button>
+          <span class="text-[11px] font-sans font-medium text-stone-600 leading-normal max-w-[130px]">Aanya Turns Seven</span>
+        </div>
+
+        <div class="flex flex-col items-center text-center" style="background: transparent !important;">
+          <span class="text-xs font-serif font-bold text-stone-900 whitespace-nowrap mb-3">14 July 2026</span>
+          <button onclick="document.getElementById('modal-monsoon').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center cursor-pointer select-none mb-3">❤️</button>
+          <span class="text-[11px] font-sans font-medium text-stone-600 leading-normal max-w-[130px]">Monsoon Portrait Shoot</span>
+        </div>
+
+        <div class="flex flex-col items-center text-center" style="background: transparent !important;">
+          <span class="text-xs font-serif font-bold text-stone-900 whitespace-nowrap mb-3">19 July 2026</span>
+          <button onclick="document.getElementById('modal-tech').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center cursor-pointer select-none mb-3">❤️</button>
+          <span class="text-[11px] font-sans font-medium text-stone-600 leading-normal max-w-[130px]">Nimbus Tech Meet</span>
+        </div>
+
+        <div class="flex flex-col items-center text-center" style="background: transparent !important;">
+          <span class="text-xs font-serif font-bold text-stone-900 whitespace-nowrap mb-3">22 July 2026</span>
+          <button onclick="document.getElementById('modal-design').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center cursor-pointer select-none mb-3">❤️</button>
+          <span class="text-[11px] font-sans font-medium text-stone-600 leading-normal max-w-[130px]">Design System Workshop</span>
+        </div>
+
+        <div class="flex flex-col items-center text-center" style="background: transparent !important;">
+          <span class="text-xs font-serif font-bold text-stone-900 whitespace-nowrap mb-3">28 July 2026</span>
+          <button onclick="document.getElementById('modal-acoustic').showModal()" class="heart-btn text-xl bg-white shadow-md border border-stone-200 rounded-full w-9 h-9 flex items-center justify-center cursor-pointer select-none mb-3">❤️</button>
+          <span class="text-[11px] font-sans font-medium text-stone-600 leading-normal max-w-[130px]">Acoustic Sunset Session</span>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <dialog id="modal-wedding" class="border-0 rounded-xl p-0 w-[90%] max-w-xs overflow-hidden bg-stone-900 shadow-2xl group relative h-[190px]">
+    <button onclick="this.closest('dialog').close()" class="absolute top-2 right-2 text-white bg-black/40 hover:bg-black/70 rounded-full w-6 h-6 flex items-center justify-center text-xs z-30 cursor-pointer border-0 transition">&times;</button>
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=400" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Wedding">
+    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent flex items-end p-3.5 z-20">
+      <div class="flex flex-col gap-0.5 text-white transform md:translate-y-3 md:opacity-0 md:transition-all md:duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+        <p class="font-serif font-bold text-sm tracking-tight leading-tight">Anand & Meera's Wedding</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1 mt-0.5"><span>🗓️</span> 7 July 2026</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1"><span>📍</span> Kumarakom Lake Resort</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="modal-birthday" class="border-0 rounded-xl p-0 w-[90%] max-w-xs overflow-hidden bg-stone-900 shadow-2xl group relative h-[190px]">
+    <button onclick="this.closest('dialog').close()" class="absolute top-2 right-2 text-white bg-black/40 hover:bg-black/70 rounded-full w-6 h-6 flex items-center justify-center text-xs z-30 cursor-pointer border-0 transition">&times;</button>
+    <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&q=80&w=400" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Birthday Party">
+    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent flex items-end p-3.5 z-20">
+      <div class="flex flex-col gap-0.5 text-white transform md:translate-y-3 md:opacity-0 md:transition-all md:duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+        <p class="font-serif font-bold text-sm tracking-tight leading-tight">Aanya Turns Seven</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1 mt-0.5"><span>🗓️</span> 11 July 2026</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1"><span>📍</span> Greenfield Banquet Hall</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="modal-monsoon" class="border-0 rounded-xl p-0 w-[90%] max-w-xs overflow-hidden bg-stone-900 shadow-2xl group relative h-[190px]">
+    <button onclick="this.closest('dialog').close()" class="absolute top-2 right-2 text-white bg-black/40 hover:bg-black/70 rounded-full w-6 h-6 flex items-center justify-center text-xs z-30 cursor-pointer border-0 transition">&times;</button>
+    <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&q=80&w=400" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Portrait Shoot">
+    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent flex items-end p-3.5 z-20">
+      <div class="flex flex-col gap-0.5 text-white transform md:translate-y-3 md:opacity-0 md:transition-all md:duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+        <p class="font-serif font-bold text-sm tracking-tight leading-tight">Monsoon Portrait Shoot</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1 mt-0.5"><span>🗓️</span> 14 July 2026</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1"><span>📍</span> Athirapilly Backwaters</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="modal-tech" class="border-0 rounded-xl p-0 w-[90%] max-w-xs overflow-hidden bg-stone-900 shadow-2xl group relative h-[190px]">
+    <button onclick="this.closest('dialog').close()" class="absolute top-2 right-2 text-white bg-black/40 hover:bg-black/70 rounded-full w-6 h-6 flex items-center justify-center text-xs z-30 cursor-pointer border-0 transition">&times;</button>
+    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=400" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Tech Annual Meet">
+    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent flex items-end p-3.5 z-20">
+      <div class="flex flex-col gap-0.5 text-white transform md:translate-y-3 md:opacity-0 md:transition-all md:duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+        <p class="font-serif font-bold text-sm tracking-tight leading-tight">Nimbus Tech Annual Meet</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1 mt-0.5"><span>🗓️</span> 19 July 2026</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1"><span>📍</span> Infopark Convention Center</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="modal-design" class="border-0 rounded-xl p-0 w-[90%] max-w-xs overflow-hidden bg-stone-900 shadow-2xl group relative h-[190px]">
+    <button onclick="this.closest('dialog').close()" class="absolute top-2 right-2 text-white bg-black/40 hover:bg-black/70 rounded-full w-6 h-6 flex items-center justify-center text-xs z-30 cursor-pointer border-0 transition">&times;</button>
+    <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&q=80&w=400" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Design Workshop">
+    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent flex items-end p-3.5 z-20">
+      <div class="flex flex-col gap-0.5 text-white transform md:translate-y-3 md:opacity-0 md:transition-all md:duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+        <p class="font-serif font-bold text-sm tracking-tight leading-tight">Design System Workshop</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1 mt-0.5"><span>🗓️</span> 22 July 2026</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1"><span>📍</span> Atelier Studio Space</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="modal-acoustic" class="border-0 rounded-xl p-0 w-[90%] max-w-xs overflow-hidden bg-stone-900 shadow-2xl group relative h-[190px]">
+    <button onclick="this.closest('dialog').close()" class="absolute top-2 right-2 text-white bg-black/40 hover:bg-black/70 rounded-full w-6 h-6 flex items-center justify-center text-xs z-30 cursor-pointer border-0 transition">&times;</button>
+    <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&q=80&w=400" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Acoustic Sunset">
+    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/30 to-transparent flex items-end p-3.5 z-20">
+      <div class="flex flex-col gap-0.5 text-white transform md:translate-y-3 md:opacity-0 md:transition-all md:duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+        <p class="font-serif font-bold text-sm tracking-tight leading-tight">Acoustic Sunset Session</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1 mt-0.5"><span>🗓️</span> 28 July 2026</p>
+        <p class="text-[10px] text-stone-300 flex items-center gap-1"><span>📍</span> Grand Hyatt Rooftop</p>
+      </div>
+    </div>
+  </dialog>
+
+</section>
+
+<!-- faq -->
+<section id="faq" class="py-24 bg-gradient-to-b from-stone-100 via-yellow-50 to-stone-100">  
+  <div class="max-w-4xl mx-auto px-6 md:px-8">
+    
+    <div class="text-center mb-12">
+      <!-- <span class="text-rose-700 font-bold tracking-widest uppercase text-sm">FAQ</span> -->
+      <h2 class="text-3xl text-rose-900  mt-2">Frequently Asked Questions</h2>
+    </div>
+    
+    <div class="space-y-4">
+      
+      <details class="group bg-white rounded-xl shadow-sm overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+        <summary class="flex items-center justify-between cursor-pointer p-6 font-semibold text-stone-800 hover:text-rose-700 transition-colors">
+          <span class="pr-4">What types of events can I book with Atelier C?</span>
+          <span class="transition-transform duration-300 group-open:-rotate-180 text-rose-800 group-hover:text-rose-400">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path></svg>
+          </span>
+        </summary>
+        <div class="px-6 pb-6 text-stone-600 text-sm leading-relaxed border-t border-stone-200 mt-2 pt-4">
+          <p class="mb-3">We offer comprehensive planning, design, and coordination across four main pillars:</p>
+          <ul class="list-disc pl-5 space-y-2 marker:text-rose-800">
+            <li><strong class="text-stone-900">Celebrations:</strong> Tailored milestones including whimsical children's birthdays, neon wonderland birthday parties, and anniversaries.</li>
+            <li><strong class="text-stone-900">Weddings:</strong> Elegant traditional temple marriages, contemporary mandap architecture setups, and classic premium glasshouse weddings.</li>
+            <li><strong class="text-stone-900">Corporate & Academic:</strong> High-performance technical seminars, multi-tiered theater layout conferences, interactive workshop panels, and professional networking functions.</li>
+            <li><strong class="text-stone-900">Creative Sessions:</strong> Boutique pre-wedding shoots, fashion portfolios, and product photography campaigns.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-sm overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+        <summary class="flex items-center justify-between cursor-pointer p-6 font-semibold text-stone-800 hover:text-rose-700 transition-colors">
+          <span class="pr-4">Do your pricing tiers include catering services, or is that coordinated separately?</span>
+          <span class="transition-transform duration-300 group-open:-rotate-180 text-rose-800 group-hover:text-rose-400">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path></svg>
+          </span>
+        </summary>
+        <div class="px-6 pb-6 text-stone-900 text-sm leading-relaxed border-t border-stone-00 mt-2 pt-4">
+          <p>Catering menu management and vendor coordination are directly included starting with our Signature plan. While the raw cost of the food is paid directly to the caterer based on your chosen menu per plate, our team takes complete control of sourcing top-tier culinary teams, managing menu tastings, supervising live food counter station layouts, and ensuring flawless hospitality presentation on the day of your event.</p>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-sm overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+        <summary class="flex items-center justify-between cursor-pointer p-6 font-semibold text-stone-800 hover:text-rose-700 transition-colors">
+          <span class="pr-4">Can you arrange professional sound arrays and live DJs for high-octane parties?</span>
+          <span class="transition-transform duration-300 group-open:-rotate-180 text-rose-800 group-hover:text-rose-400">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path></svg>
+          </span>
+        </summary>
+        <div class="px-6 pb-6 text-stone-900 text-sm leading-relaxed border-t border-stone-800 mt-2 pt-4">
+          <p>Yes. As showcased in our DJ Party Night setups, we partner with premium audio-visual engineers to supply club-grade acoustic line-array sound systems, moving-head concert lighting layouts, intelligent neon rigs, and experienced open-format professional DJs. We customize the technical layout to match your venue's acoustic properties perfectly.</p>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-sm overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+        <summary class="flex items-center justify-between cursor-pointer p-6 font-semibold text-stone-800 hover:text-rose-700 transition-colors">
+          <span class="pr-4">Do you offer wardrobe consulting or clothing and attire rentals for photography shoots?</span>
+          <span class="transition-transform duration-300 group-open:-rotate-180 text-rose-800 group-hover:text-rose-400">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path></svg>
+          </span>
+        </summary>
+        <div class="px-6 pb-6 text-stone-900 text-sm leading-relaxed border-t border-stone-800 mt-2 pt-4">
+          <p>Absolutely. For our pre-wedding shoots, fashion portfolios, and traditional wedding sessions, we coordinate with boutique bridal studios and high-end luxury clothing rental partners. We help guide your look book theme, assist with sizing trials, and arrange the logistics for premium gowns, traditional attire, and suits so you look stunning without needing to buy expensive wardrobe pieces for a single session.</p>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-sm overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+        <summary class="flex items-center justify-between cursor-pointer p-6 font-semibold text-stone-800 hover:text-rose-700 transition-colors">
+          <span class="pr-4">How does Atelier C manage technical corporate events, seminars, and workshops?</span>
+          <span class="transition-transform duration-300 group-open:-rotate-180 text-rose-800 group-hover:text-rose-400">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path></svg>
+          </span>
+        </summary>
+        <div class="px-6 pb-6 text-stone-900 text-sm leading-relaxed border-t border-stone-800 mt-2 pt-4">
+          <p>We transition from whimsical styling to sleek, sharp corporate ergonomics. For tech seminars and global developmental panels, we coordinate high-definition LED backdrops, dual presenter multi-screens, live-streaming network pipelines, clear podium audio arrays, and seamless registration check-in stations. We guarantee your itinerary runs exactly to the minute.</p>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-sm overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+        <summary class="flex items-center justify-between cursor-pointer p-6 font-semibold text-stone-800 hover:text-rose-700 transition-colors">
+          <span class="pr-4">What is the difference between the Essentials, Signature, and Grand pricing packages?</span>
+          <span class="transition-transform duration-300 group-open:-rotate-180 text-rose-800 group-hover:text-rose-400">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path></svg>
+          </span>
+        </summary>
+        <div class="px-6 pb-6 text-stone-900 text-sm leading-relaxed border-t border-stone-800 mt-2 pt-4">
+          <ul class="list-disc pl-5 space-y-3 marker:text-rose-800">
+            <li><strong class="text-stone-900">Essentials (₹25,000):</strong> Tailored for up to 50 guests. It focuses on beautiful layout aesthetics, initial venue shortlisting, decor staging, and structural seating blueprints alongside a dedicated Day-of Coordinator.</li>
+            <li><strong class="text-stone-900">Signature (₹65,000):</strong> Our most popular comprehensive package for up to 150 guests. It adds full catering team coordination, custom invitations, and 4 hours of professional event photography coverage.</li>
+            <li><strong class="text-stone-900">Grand (Custom Pricing):</strong> Engineered exclusively for large scale multi-day weddings, high-capacity corporate conferences, and complex venue transformations requiring deep end-to-end management.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-sm overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+        <summary class="flex items-center justify-between cursor-pointer p-6 font-semibold text-stone-800 hover:text-rose-700 transition-colors">
+          <span class="pr-4">Can I book a standalone photography or videography session without a decor package?</span>
+          <span class="transition-transform duration-300 group-open:-rotate-180 text-rose-800 group-hover:text-rose-400">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path></svg>
+          </span>
+        </summary>
+        <div class="px-6 pb-6 text-stone-900 text-sm leading-relaxed border-t border-stone-800 mt-2 pt-4">
+          <p>Yes, you can. While we specialize in end-to-end experiential design, we provide independent, standalone booking blocks for cinematic pre-wedding stories, child portrait sessions, or corporate highlight reels. Our media crew works with modern high-fidelity equipment to deliver beautifully graded galleries and edited recap reels.</p>
+        </div>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-sm overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+        <summary class="flex items-center justify-between cursor-pointer p-6 font-semibold text-stone-800 hover:text-rose-700 transition-colors">
+          <span class="pr-4">How early should we lock in our booking calendar date?</span>
+          <span class="transition-transform duration-300 group-open:-rotate-180 text-rose-800 group-hover:text-rose-400">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path></svg>
+          </span>
+        </summary>
+        <div class="px-6 pb-6 text-stone-900 text-sm leading-relaxed border-t border-stone-800 mt-2 pt-4">
+          <p>To safeguard our high operational standards, we limit the number of active productions we accept each calendar week. For custom multi-day weddings and massive corporate events (Grand Tier), we recommend reserving your date 3 to 6 months in advance. For Essentials or Signature birthdays and photography shoots, a minimum notification layout of 4 weeks gives us ideal preparation alignment.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<section>
+  <!-- Fixed inline arbitrary background image syntax + added cover formatting -->
+  <footer class="relative bg-[url('https://thumbsnap.com/i/F9b7od8M.jpg')] bg-cover bg-center bg-no-repeat text-stone-100 ">
+    
+    <!-- Dark overlay to make text pop against the background image -->
+    <div class="absolute inset-0 bg-stone-900/85 backdrop-blur-[2px]"></div>
+
+    <!-- Changed absolute to relative to ensure footer takes up layout space correctly -->
+    <div class="relative z-10 mx-auto w-full max-w-screen-xl pt-12">
+      <div class="grid grid-cols-2 gap-8 px-6 py-6 lg:py-8 md:grid-cols-4">
+        <div>
+          <!-- Cleaned up branding header -->
+          <h2 class="mb-6">
+            <span class="text-xl sm:text-2xl md:text-3xl font-serif font-semibold tracking-tight text-stone-50 whitespace-nowrap" id="lt">
+              Atelier<span class="text-base sm:text-lg md:text-xl font-sans font-bold text-rose-900 ml-0.5">C</span>
+            </span>
+          </h2>
+          <ul class="text-stone-400 font-medium text-sm">
+            <li class="mb-4"><a href="#about" class="hover:text-stone-100 hover:underline transition">About</a></li>
+            <li class="mb-4"><a href="./Register.html" class="hover:text-stone-100 hover:underline transition">Registration</a></li>
+            <li class="mb-4"><a href="./booking.html" class="hover:text-stone-100 hover:underline transition">Booking</a></li>
+            <li class="mb-4"><a href="./contact.html" class="hover:text-stone-100 hover:underline transition">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="mb-6 text-sm font-semibold tracking-wider text-olive-400 uppercase">Services</h2>
+          <ul class="text-stone-400 font-medium text-sm">
+            <li class="mb-4"><a href="#services" class="hover:text-stone-100 hover:underline transition">Birthday Party Planning</a></li>
+            <li class="mb-4"><a href="#services" class="hover:text-stone-100 hover:underline transition">Wedding Management</a></li>
+            <li class="mb-4"><a href="#services" class="hover:text-stone-100 hover:underline transition">Photography Services</a></li>
+            <li class="mb-4"><a href="#services" class="hover:text-stone-100 hover:underline transition">Corporate Event Management</a></li>
+            <li class="mb-4"><a href="#services" class="hover:text-stone-100 hover:underline transition">Workshops & Seminars</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="mb-6 text-sm font-semibold tracking-wider text-olive-400 uppercase">Legal</h2>
+          <ul class="text-stone-400 font-medium text-sm">
+            <li class="mb-4"><a href="#" class="hover:text-stone-100 hover:underline transition">Privacy Policy</a></li>
+            <li class="mb-4"><a href="#" class="hover:text-stone-100 hover:underline transition">Licensing</a></li>
+            <li class="mb-4"><a href="#" class="hover:text-stone-100 hover:underline transition">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="mb-6 text-sm font-semibold tracking-wider text-olive-400 uppercase">Download</h2>
+          <ul class="text-stone-400 font-medium text-sm">
+            <li class="mb-4"><a href="#" class="hover:text-stone-100 hover:underline transition">iOS</a></li>
+            <li class="mb-4"><a href="#" class="hover:text-stone-100 hover:underline transition">Android</a></li>
+            <li class="mb-4"><a href="#" class="hover:text-stone-100 hover:underline transition">Windows</a></li>
+            <li class="mb-4"><a href="#" class="hover:text-stone-100 hover:underline transition">MacOS</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Bottom Bar with matched color values -->
+      <div class="px-6 py-6 mt-8 border-t border-stone-800/60 md:flex md:items-center md:justify-between">
+        <span class="text-xs md:text-sm text-stone-500 sm:text-center">
+          © 2026 <a href="#" class="hover:underline text-stone-400">AtelierC™</a>. All Rights Reserved.
+        </span>
+        <div class="flex mt-4 sm:justify-center md:mt-0 space-x-5">
+          <a href="#" class="text-stone-400 hover:text-stone-100 transition">
+            <i class="fa-brands fa-facebook fa-lg"></i>
+            <span class="sr-only">Facebook page</span>
+          </a>
+          <a href="#" class="text-stone-400 hover:text-stone-100 transition">
+            <i class="fa-brands fa-x-twitter fa-lg"></i>
+            <span class="sr-only">Twitter page</span>
+          </a>
+          <a href="#" class="text-stone-400 hover:text-stone-100 transition">
+            <i class="fa-brands fa-instagram fa-lg"></i>
+            <span class="sr-only">Instagram page</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Draggable.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/InertiaPlugin.min.js"></script>
+
+<script>
+gsap.registerPlugin(ScrollTrigger, SplitText);
+
+/* TEXT ANIMATION */
+
+const textTl = gsap.timeline({
+  scrollTrigger: {
+    trigger: "#about",
+    start: "top 75%"
+  }
+});
+
+textTl
+.from(".about-badge", {
+  y: 30,
+  opacity: 0,
+  duration: 0.6
+})
+.from(".about-heading", {
+  y: 50,
+  opacity: 0,
+  duration: 0.8
+}, "-=0.3")
+.from(".about-quote", {
+  scale: 0.9,
+  opacity: 0,
+  duration: 0.6
+}, "-=0.4")
+.from(".about-text", {
+  y: 30,
+  opacity: 0,
+  stagger: 0.3,
+  duration: 0.8
+}, "-=0.3");
+  document.addEventListener("DOMContentLoaded", () => {
+      gsap.registerPlugin(ScrollTrigger, SplitText);
+
+      // --- Animation #1: scroll reveal ---
+      gsap.utils.toArray('#gallery .group').forEach((card, i) => {
+        gsap.from(card, {
+          opacity: 0,
+          y: 40,
+          scale: 0.96,
+          duration: 0.8,
+          ease: "power3.out",
+          scrollTrigger: {
+            trigger: card,
+            start: "top 85%",
+            toggleActions: "play none none none"
+          },
+          delay: (i % 3) * 0.1
+        });
+      });
+
+      // --- Animation #3: headline split text ---
+      const split = new SplitText("#gallery h1", { type: "words" });
+      gsap.from(split.words, {
+        opacity: 0,
+        y: 30,
+        duration: 0.6,
+        stagger: 0.08,
+        ease: "power3.out",
+        scrollTrigger: { trigger: "#gallery h1", start: "top 90%" }
+      });
+
+    });
+
+    /* ============================================================
+   PRICING SECTION ANIMATIONS
+   ============================================================ */
+
+// 1. Header entrance
+gsap.from(".pricing-badge", {
+  opacity: 0, y: 20, duration: 0.6, ease: "power3.out",
+  scrollTrigger: { trigger: "#pricing", start: "top 80%" }
+});
+gsap.from(".pricing-heading", {
+  opacity: 0, y: 36, duration: 0.8, ease: "power3.out", delay: 0.15,
+  scrollTrigger: { trigger: "#pricing", start: "top 80%" }
+});
+
+// 2. Cards: staggered rise + slight rotateX
+gsap.from(".price-card", {
+  opacity: 0, y: 70, rotateX: 12, scale: 0.94,
+  duration: 0.9, ease: "power4.out", stagger: 0.18,
+  scrollTrigger: { trigger: "#pricing .grid", start: "top 82%" }
+});
+
+// 3. Popular badge bouncy pop
+gsap.from(".popular-badge", {
+  scale: 0, opacity: 0, duration: 0.55, ease: "back.out(2.2)", delay: 0.7,
+  scrollTrigger: { trigger: "#pricing .grid", start: "top 82%" }
+});
+
+// 4. Feature list stagger inside each card
+document.querySelectorAll(".price-card").forEach((card) => {
+  gsap.from(card.querySelectorAll(".price-feature"), {
+    opacity: 0, x: -18, duration: 0.45, ease: "power2.out",
+    stagger: 0.1, delay: 0.5,
+    scrollTrigger: { trigger: card, start: "top 85%" }
+  });
+});
+
+// 5. Price amount pop
+gsap.from(".price-amount", {
+  scale: 0.7, opacity: 0, duration: 0.55, ease: "back.out(1.8)",
+  stagger: 0.18, delay: 0.3,
+  scrollTrigger: { trigger: "#pricing .grid", start: "top 82%" }
+});
+
+// 6. Shimmer sweep — looping
+gsap.to(".shimmer-beam", {
+  left: "140%", duration: 2.2, ease: "power1.inOut",
+  repeat: -1, repeatDelay: 3.5, delay: 1.2
+});
+
+// 7. Floating pulse on popular card — minimal, sub-pixel shifting using yPercent
+gsap.to(".price-card--popular", {
+  yPercent: 1.5,       // Subtle vertical float (1.5% of its height) instead of fixed pixels
+  duration: 2.5,       // Made it slower and more elegant
+  ease: "sine.inOut",
+  yoyo: true, 
+  repeat: -1, 
+  delay: 1
+});
+
+// 8. Mouse 3D tilt on hover
+document.querySelectorAll(".price-card").forEach((card) => {
+  card.addEventListener("mousemove", (e) => {
+    const rect = card.getBoundingClientRect();
+    const dx = (e.clientX - (rect.left + rect.width / 2)) / (rect.width / 2);
+    const dy = (e.clientY - (rect.top + rect.height / 2)) / (rect.height / 2);
+    
+    gsap.to(card, {
+      rotateY: dx * 5,       // Reduced slightly for a more premium look
+      rotateX: -dy * 5,      // Reduced slightly for a more premium look
+      scale: 1.02,
+      boxShadow: "0 20px 45px -10px rgba(0,0,0,0.12)",
+      duration: 0.4, 
+      ease: "power2.out",
+      overwrite: "auto"      // Prevents GSAP conflicts from jumping mid-hover
+    });
+  });
+  
+  card.addEventListener("mouseleave", () => {
+    gsap.to(card, {
+      rotateY: 0, 
+      rotateX: 0, 
+      scale: 1,
+      boxShadow: "0 1px 3px rgba(0,0,0,0.06)",
+      duration: 0.6, 
+      ease: "power2.out",    // Changed from elastic to power to avoid wild rubber-banding snaps
+      overwrite: "auto"      // Hands control cleanly back to the looping float timeline
+    });
+  });
+});
+</script>
+</body>
+</html>

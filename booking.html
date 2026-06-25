@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier C | Booking</title>
+
+    <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- favicon -->
+     <link rel="shortcut icon" href="https://i.postimg.cc/QdQKnfWY/logo.png" type="image/x-icon">
+
+    <!-- flowbite -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Birthstone&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Jura:wght@300..700&family=Love+Light&family=Nabla&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Parisienne&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&family=Press+Start+2P&family=Quicksand:wght@300..700&family=WindSong:wght@400;500&display=swap" rel="stylesheet">    
+
+
+<style>
+ #lt{
+    font-family: "Parisienne", cursive;
+}
+
+/* Page Background */
+body{
+    background:
+    radial-gradient(
+        circle at top right,
+        rgba(136,19,55,.06),
+        transparent 30%
+    ),
+    radial-gradient(
+        circle at bottom left,
+        rgba(120,113,108,.05),
+        transparent 35%
+    ),
+    linear-gradient(
+        180deg,
+        #f8faf7 0%,
+        #eef0ea 50%,
+        #f8faf7 100%
+    );
+}
+
+/* Luxury Heading */
+.booking-heading{
+    font-family:'Cormorant Garamond', serif;
+    font-size:30px;
+    font-weight:700;
+    color:#881337;
+    line-height:1;
+    letter-spacing:1px;
+}
+
+.booking-heading::after{
+    content:'';
+    display:block;
+    width:90px;
+    height:3px;
+    margin:18px auto 0;
+    border-radius:999px;
+    background:linear-gradient(
+        90deg,
+        #881337,
+        #be185d
+    );
+}
+
+/* Eyebrow Text */
+.booking-eyebrow{
+    font-family:'Manrope', sans-serif;
+    text-transform:uppercase;
+    letter-spacing:4px;
+    color:#b45309;
+    font-size:.75rem;
+}
+
+/* Subtitle */
+.booking-subtext{
+    font-family:'Manrope', sans-serif;
+    max-width:650px;
+    line-height:1.8;
+    color:#57534e;
+}
+
+/* Booking Card */
+
+
+/* Form Typography */
+.booking-field label,
+.booking-field input,
+.booking-field select,
+.booking-field textarea,
+.booking-field p{
+    font-family:'Manrope', sans-serif;
+}
+</style>
+</head>
+<body>
+     <!-- HEADER NAVBAR -->
+<header>
+<nav class="bg-stone-50/90 backdrop-blur-xs fixed top-0 start-0 w-full z-50 border-b border-stone-200 ">
+   <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <!-- Adjusted container alignment with items-center -->
+    <a href="index.html" class="flex items-center gap-2 sm:space-x-3 rtl:space-x-reverse">
+        <!-- Made image fluid on mobile using max-width, maintaining proportions -->
+        <img src="https://i.postimg.cc/QdQKnfWY/logo.png" class="w-14 h-auto sm:w-[80px]" alt="Atelier C Logo">
+        
+        <!-- Standardized text sizes using fluid responsive sizing classes -->
+        <span class="text-xl mt-5 sm:text-2xl md:text-3xl text-heading font-semibold whitespace-nowrap tracking-tight" id="lt">
+            Atelier<span class="text-base sm:text-lg md:text-xl font-bold text-rose-900 ml-0.5">C</span>
+        </span>
+    </a>
+    <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+        <!-- <button type="button" class="text-white bg-rose-900 hover:bg-rose-800 box-border border border-transparent rounded focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-3 py-2 focus:outline-none">Get started</button>  -->
+        <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-rose-900  hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-sticky" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+        </button>
+    </div>
+    <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+      <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li>
+          <a href="./index.html" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >Home</a>
+        </li>
+        <!-- <li>
+          <a href="#about" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >About Us</a>
+        </li>
+        <li>
+          <a href="#services" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >Services</a>
+        </li>
+        <li>
+          <a href="#gallery" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >Works</a>
+        </li>
+        <li>
+          <a href="#faq" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >FAQ</a>
+        </li>
+        <li> -->
+          <a href="./login.html" class="block py-2 px-3 text-heading rounded hover:text-rose-900 transition md:hover:text-rose-900 transition md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Login</a>
+        </li>
+        <li>
+          <a href="./Register.html" class="block py-2 px-3 text-heading rounded hover:text-rose-900 transition md:hover:bg-transparent md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Registration</a>
+        </li>
+        <li>
+          <a href="./booking.html" class="block py-2 px-3 text-heading rounded text-rose-900 transition md:hover:bg-transparent md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Booking</a>
+        </li>
+        <li>
+          <a href="./contact.html" class="block py-2 px-3 text-heading rounded hover:text-rose-900 transition md:hover:bg-transparent md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Contact</a>
+        </li>
+         <li>
+           <button type="button" class="flex text-sm bg-neutral-primary rounded-full md:me-0 focus:ring-4 focus:ring-neutral-tertiary" id="user-menu-button" aria-expanded="false" data-dropdown-toggle="user-dropdown" data-dropdown-placement="bottom">
+        <span class="sr-only">Open user menu</span>
+        <img class="w-8 h-8 rounded-full" src="https://thumbsnap.com/i/75fdXf4B.jpg" alt="user photo">
+      </button>
+      <!-- Dropdown menu -->
+      <div class="z-50 hidden bg-rose-50 border border-default-medium rounded shadow-lg w-44" id="user-dropdown">
+        <div class="px-4 py-3 text-sm border-b border-default">
+          <span class="block text-heading font-medium">Nithya Das</span>
+          <span class="block text-body truncate">nithya123@gmail.com</span>
+        </div>
+        <ul class="p-2 text-sm text-body font-medium" aria-labelledby="user-menu-button">
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Dashboard</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Settings</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Earnings</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Sign out</a>
+          </li>
+        </ul>
+      </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+</header>  
+    <!-- BOOKING FORM  -->
+<section>
+    <p class="text-center tect-xs font-semibold text-amber-600 mb-2 mt-30 booking-eyebrow">Reservation Desk</p>
+    <p class="text-center text-3xl md:text-4xl font-normal text-stone-900 mb-2 booking-heading">Book Your Event</p>
+    <p class="text-center text-sm text-stone-600 mx-auto booking-subtext">Fill in the initial details of your gathering. Our coordination team will get back to you with custom packages.</p>
+
+<div class="flex mx-auto px-5 py-12 max-w-xl w-full bg-stone-100 mt-10 mb-20  rounded shadow-2xl booking-card">
+
+<form class="max-w-xl mx-auto space-y-6">
+
+  <!-- Row 1: Full Name & Email Address -->
+  <div class="grid md:grid-cols-2 md:gap-6 booking-field">
+    <div class="relative z-0 w-full mb-5 group">
+      <input type="text" name="full_name" id="full_name" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+      <label for="full_name" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Full Name</label>
+    </div>
+    <div class="relative z-0 w-full mb-5 group">
+      <input type="email" name="floating_email" id="floating_email" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+      <label for="floating_email" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Email address</label>
+    </div>
+  </div>
+
+  <!-- Row 2: Phone Number & Preferred Date -->
+  <div class="grid md:grid-cols-2 md:gap-6 booking-field">
+    <div class="relative z-0 w-full mb-5 group">
+      <input type="tel" pattern="[0-9]{10}" inputmode="numeric" maxlength="10" name="floating_phone" id="floating_phone" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+      <label for="floating_phone" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Phone number</label>
+    </div>
+    <div class="relative z-0 w-full mb-5 group">
+      <input type="date" name="preferred_date" id="preferred_date" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" required />
+      <label for="preferred_date" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Preferred Date</label>
+    </div>
+  </div>
+
+  <!-- Row 3: Event Type Dropdown & Desired Tier Dropdown -->
+  <div class="grid md:grid-cols-2 md:gap-6 booking-field">
+    <div class="w-full mb-5">
+      <label for="event_type" class="block mb-2.5 text-sm font-medium text-heading">Event Type</label>
+      <select id="event_type" required class="block w-full px-3 py-2.5 bg-stone-900/20  hover:bg-amber-100/50  border rounded border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body">
+        <option value="" disabled selected>Select an event type</option>
+        <option value="birthday">Birthday Party</option>
+        <option value="wedding">Wedding / Engagement</option>
+        <option value="photography">Photography Sessions</option>
+        <option value="corporate">Corporate Event</option>
+        <option value="workshop">Workshop / Seminar</option>
+      </select>
+    </div>
+    <div class="w-full mb-5">
+      <label for="desired_tier" class="block mb-2.5 text-sm font-medium text-heading">Desired Tier</label>
+      <select id="desired_tier" required class="block w-full px-3 py-2.5 bg-stone-900/20 hover:bg-amber-100/50   border rounded border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body">
+        <option value="" disabled selected>Select a tier</option>
+        <option value="signature">Signature</option>
+        <option value="essential">Essential</option>
+        <option value="grand">Grand</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Estimated Guests Quantity Counter Component -->
+  <div class="w-full mb-5 flex flex-col items-center sm:items-start booking-field">
+    <label for="guests-input" class="block mb-2.5 text-sm font-medium text-heading">Estimated Guests:</label>
+    <div class="relative flex items-center w-full max-w-[11rem] shadow-xs rounded-base">
+      <button type="button" id="decrement-button" data-input-counter-decrement="guests-input" class="text-body border-default-medium hover:bg-neutral-tertiary-medium hover:text-heading focus:ring-1 focus:ring-rose-800 font-medium leading-5 rounded-s-base text-sm px-3 focus:outline-none h-10">
+        <svg class="w-4 h-4 text-heading" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14"/></svg>
+      </button>
+
+      <input type="text" id="guests-input" data-input-counter data-input-counter-min="1" data-input-counter-max="1000000" aria-describedby="helper-text-explanation" class="border rounded bg-stone-900/20 hover:bg-amber-100/50  h-10 placeholder:text-heading text-heading text-center w-full bg-neutral-secondary-medium border-default-medium py-2.5 placeholder:text-body block pb-6 text-xs" placeholder="" value="50" required />
+      <div class="absolute bottom-1 start-1/2 -translate-x-1/2 rtl:translate-x-1/2 flex items-center text-xs text-body-subtle space-x-1 rtl:space-x-reverse">
+        <!-- <svg class="w-3 h-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.5v15m7-7H5"/></svg> -->
+        <span>Guests</span>
+      </div>
+
+      <button type="button" id="increment-button" data-input-counter-increment="guests-input" class="text-body  border-default-medium hover:bg-neutral-tertiary-medium hover:text-heading focus:ring-1 focus:ring-rose-800 font-medium leading-5 rounded-e-base text-sm px-3 focus:outline-none h-10">
+        <svg class="w-4 h-4 text-heading" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7 7V5"/></svg>
+      </button>
+    </div>
+    <p id="helper-text-explanation" class="mt-2.5 text-sm text-body">Please select the number of expected attendees.</p>
+  </div>
+
+  <!-- Venue Notes & Requirements Text Area -->
+  <div class="w-full mb-5 booking-field">
+    <label for="venue_notes" class="block mb-2.5 text-sm font-medium text-heading">Venue Notes & Requirements</label>
+    <textarea id="venue_notes" rows="4" class="bg-stone-900/20  border rounded border-default-medium text-heading text-sm rounded-base hover:bg-amber-100/50 focus:ring-brand focus:border-brand block w-full p-3.5 shadow-xs placeholder:text-body" placeholder="Write any specific requirements or details about your venue here..."></textarea>
+  </div>
+    
+  <p class="text-center text-sm text-stone-500 mx-auto mt-2 booking-field">Have a Vision? Upload Your Mood Board</p>
+  
+  <!-- mood board -->
+   <div  class="w-full mb-5 booking-field">
+  <label class="block mb-2.5 text-sm font-medium text-heading" for="file_input"></label>
+  <input class="cursor-pointer bg-neutral-secondary-medium border rounded border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full shadow-xs placeholder:text-body" id="file_input" type="file">
+  </div>
+
+  <!-- Centered Submit Button -->
+  <div class="text-center pt-2 booking-field">
+    <button type="submit" class="w-full sm:w-auto text-white bg-rose-900 box-border border rounded border-transparent hover:bg-rose-800 focus:ring-4 focus:ring-rose-800 shadow-xs font-medium leading-5 rounded-base text-sm px-6 py-3 focus:outline-none transition-colors">
+      Submit Booking Request
+    </button>
+  </div>
+
+</form>
+ </div>
+</section>
+<section class="m-8">
+<footer class="bg-stone-200">
+    <div class="mx-auto w-full max-w-screen-xl">
+      <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+        <div>
+            <span class="text-xl sm:text-2xl md:text-3xl font-serif font-semibold tracking-tight text-gray-900 whitespace-nowrap" id="lt">
+              Atelier<span class="text-base sm:text-lg md:text-xl font-sans font-bold text-grey-400 ml-0.5">C</span>
+            </span>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="./index.html" class=" hover:underline">About</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./Register.html" class="hover:underline">Registration</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./booking.html" class="hover:underline">Booking</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./contact.html" class="hover:underline">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Services</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Birthday Party Planning</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Wedding Management</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Photography Services</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Corporate Event Management</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Workshops & Seminars</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Legal</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Licensing</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Download</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">iOS</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Android</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Windows</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">MacOS</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="px-4 py-6 bg-neutral-secondary-soft md:flex md:items-center md:justify-between">
+        <span class="text-sm text-body sm:text-center">© 2026 <a href="https://flowbite.com/">AtelierC™</a>. All Rights Reserved.
+        </span>
+        <div class="flex mt-4 sm:justify-center md:mt-0 space-x-2 rtl:space-x-reverse">
+          <a href="#" class="text-body hover:text-heading">
+                <i class="fa-brands fa-facebook fa-xl" style="color: rgb(0, 3, 6);"></i>
+                <span class="sr-only">Facebook page</span>
+            </a>
+           
+            <a href="#" class="text-body hover:text-heading ms-5">
+           <i class="fa-brands fa-x-twitter fa-xl" style="color: rgb(0, 3, 6);"></i>
+            <span class="sr-only">Twitter page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+            <i class="fa-brands fa-instagram fa-xl" style="color: rgb(0, 3, 6);"></i>
+            <span class="sr-only">Twitter page</span>
+            </a>
+            
+        </div>
+      </div>
+    </div>
+</footer>
+
+    </section>
+
+    <!--flowbite  -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+    <!-- gsap -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  gsap.registerPlugin(SplitText);
+
+  const split = new SplitText(".booking-heading", { type: "words" });
+
+  const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+
+  tl.from(".booking-eyebrow", { opacity: 0, y: 16, duration: 0.5 })
+    .from(split.words, { opacity: 0, y: 24, duration: 0.6, stagger: 0.06 }, "-=0.2")
+    .from(".booking-subtext", { opacity: 0, y: 16, duration: 0.5 }, "-=0.3")
+    .from(".booking-card", { opacity: 0, y: 30, scale: 0.98, duration: 0.7 }, "-=0.2")
+    .from(".booking-field", { opacity: 0, y: 20, duration: 0.5, stagger: 0.08 }, "-=0.4");
+});
+</script>
+
+</body>
+</html>

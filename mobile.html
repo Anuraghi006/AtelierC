@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AtelierC | Mobile Sign In</title>
+    <link rel="shortcut icon" href="https://i.postimg.cc/QdQKnfWY/logo.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Birthstone&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Jura:wght@300..700&family=Love+Light&family=Nabla&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Parisienne&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&family=Press+Start+2P&family=Quicksand:wght@300..700&family=WindSong:wght@400;500&display=swap" rel="stylesheet">  
+
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <style>
+       #lt {
+        font-family: "Parisienne", cursive;
+      }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900 overflow-x-hidden font-['Open_Sans']">
+
+  <header>
+    <nav class="bg-stone-50/90 backdrop-blur-xs fixed top-0 start-0 w-full z-50 border-b border-stone-200">
+       <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+        <a href="index.html" class="flex items-center gap-2 sm:space-x-3 rtl:space-x-reverse">
+            <img src="https://i.postimg.cc/QdQKnfWY/logo.png" class="w-14 h-auto sm:w-[80px]" alt="Atelier C Logo">
+            <span class="text-xl mt-5 sm:text-2xl md:text-3xl text-heading font-semibold whitespace-nowrap tracking-tight" id="lt">
+                Atelier<span class="text-base sm:text-lg md:text-xl font-bold text-rose-900 ml-0.5">C</span>
+            </span>
+        </a>
+        <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+            <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded md:hidden hover:bg-rose-900 hover:text-white focus:outline-none focus:ring-2 focus:ring-neutral-200" aria-controls="navbar-sticky" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+            </button>
+        </div>
+        <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+          <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-stone-200 rounded-lg bg-stone-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 font-['Open_Sans']">
+            <li>
+              <a href="./index.html" class="block py-2 px-3 text-stone-700 rounded hover:text-rose-900 transition md:p-0">Home</a>
+            </li>
+            <li>
+              <a href="./login.html" class="block py-2 px-3 text-stone-700 rounded hover:text-rose-900 transition md:p-0">Login</a>
+            </li>
+            <li>
+              <a href="./Register.html" class="block py-2 px-3 text-stone-700 rounded hover:text-rose-900 transition md:p-0">Registration</a>
+            </li>
+            <li>
+              <a href="./booking.html" class="block py-2 px-3 text-stone-700 rounded hover:text-rose-900 transition md:p-0">Booking</a>
+            </li>
+            <li>
+              <a href="./contact.html" class="block py-2 px-3 text-stone-700 rounded hover:text-rose-900 transition md:p-0">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>  
+
+  <section id="mobilelogin" class="min-h-screen flex flex-col justify-center items-center pt-24 px-4 pb-12">
+    <div class="text-center w-full max-w-md overflow-hidden">
+        <h2 class="text-sm tracking-wider text-rose-900 font-bold pb-1 uppercase font-['Quicksand'] login-reveal-text opacity-0">Welcome Back</h2>
+        <p class="text-2xl sm:text-3xl font-bold pb-4 text-stone-800 font-['Jura'] tracking-wide login-reveal-text opacity-0">Sign In To AtelierC</p>
+        
+        <div class="mb-6 login-reveal-text opacity-0">
+          <p class="text-base text-stone-500 flex justify-center items-center gap-2 font-['Open_Sans']">
+            <a href="./login.html" class="hover:text-rose-700 transition">Email</a>
+            <span class="text-stone-300">|</span>
+            <a href="#mobilelogin" class="text-rose-900 font-semibold border-b border-rose-950">Mobile no</a>
+          </p>
+        </div>
+    </div>
+
+    <div class="login-card opacity-0 border border-rose-800/40 rounded-xl w-full max-w-[400px] p-2 bg-olive-300/10 backdrop-blur-xs shadow-xs transform-gpu">
+        <div class="border border-rose-800/60 rounded-lg p-5 bg-white">
+            <form id="mobileForm" class="flex flex-col gap-4">
+                <div class="flex flex-col gap-1.5 form-element opacity-0">
+                    <label for="mobile" class="text-sm font-medium text-stone-700 font-['Open_Sans']">Mobile Number</label>
+                    <input type="tel" id="mobile" required placeholder="+91 9876543210"
+                     class="w-full border-b-2 border-stone-200 focus:border-rose-800 outline-none pb-1 text-sm transition font-['Open_Sans']">
+                </div>
+                 
+                <div class="flex flex-col gap-1.5 form-element opacity-0">
+                    <label for="password" class="text-sm font-medium text-stone-700 font-['Open_Sans']">Password</label>
+                    <input type="password" required id="password" placeholder="********" 
+                     class="w-full border-b-2 border-stone-200 focus:border-rose-800 outline-none pb-1 text-sm transition font-['Open_Sans']">
+                </div>
+
+                <div class="flex flex-row justify-between items-center text-xs sm:text-sm mt-2 form-element opacity-0">
+                    <div class="flex items-center gap-1.5">
+                        <input type="checkbox" id="remember" class="rounded text-rose-900 focus:ring-rose-800 border-stone-300">
+                        <label for="remember" class="text-stone-600 cursor-pointer font-['Open_Sans']">Remember Me</label>
+                    </div>
+                    <div>
+                        <a href="#" class="text-rose-800 hover:underline font-['Open_Sans']">Forgot password?</a>
+                    </div>
+                </div>
+
+                <div class="mt-4 form-element opacity-0">
+                    <button type="submit" class="w-full py-2.5 bg-rose-800 hover:bg-rose-900 text-white font-medium text-sm rounded-md shadow-md shadow-rose-900/20 transition cursor-pointer font-['Quicksand'] tracking-wider">
+                        Login
+                    </button>
+                </div>
+            </form>
+
+            <div class="flex justify-center items-center gap-1 text-sm mt-5 pt-4 border-t border-stone-100 form-element opacity-0">
+                <p class="text-stone-500 font-['Open_Sans']">Don't Have an Account?</p>
+                <a href="./Register.html" class="text-rose-800 font-medium hover:underline font-['Open_Sans']">Register Here</a>
+            </div>
+        </div>
+    </div>
+  </section>
+
+<section class="m-8">
+<footer class="bg-stone-200 font-['Open_Sans']">
+    <div class="mx-auto w-full max-w-screen-xl">
+      <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+        <div>
+            <span class="text-xl sm:text-2xl md:text-3xl font-serif font-semibold tracking-tight text-gray-900 whitespace-nowrap" id="lt">
+              Atelier<span class="text-base sm:text-lg md:text-xl font-sans font-bold text-grey-400 ml-0.5">C</span>
+            </span>
+            <ul class="text-body font-medium mt-4">
+                <li class="mb-4">
+                    <a href="./index.html" class=" hover:underline">About</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./Register.html" class="hover:underline">Registration</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./booking.html" class="hover:underline">Booking</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./contact.html" class="hover:underline">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase font-['Quicksand']">Services</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Birthday Party Planning</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Wedding Management</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Photography Services</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Corporate Event Management</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Workshops & Seminars</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase font-['Quicksand']">Legal</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Licensing</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase font-['Quicksand']">Download</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">iOS</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Android</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Windows</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">MacOS</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="px-4 py-6 bg-neutral-secondary-soft md:flex md:items-center md:justify-between">
+        <span class="text-sm text-body sm:text-center">© 2026 <a href="https://flowbite.com/">AtelierC™</a>. All Rights Reserved.
+        </span>
+        <div class="flex mt-4 sm:justify-center md:mt-0 space-x-2 rtl:space-x-reverse">
+          <a href="#" class="text-body hover:text-heading">
+                <i class="fa-brands fa-facebook fa-xl" style="color: rgb(0, 3, 6);"></i>
+                <span class="sr-only">Facebook page</span>
+            </a>
+           
+            <a href="#" class="text-body hover:text-heading ms-5">
+           <i class="fa-brands fa-x-twitter fa-xl" style="color: rgb(0, 3, 6);"></i>
+            <span class="sr-only">Twitter page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+            <i class="fa-brands fa-instagram fa-xl" style="color: rgb(0, 3, 6);"></i>
+            <span class="sr-only">Twitter page</span>
+            </a>
+        </div>
+      </div>
+    </div>
+</footer>
+</section>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      // Mobile validation logic
+      const form = document.getElementById("mobileForm");
+      if (form) {
+        form.addEventListener("submit", function(e) {
+          const mobile = document.getElementById("mobile").value;
+          const password = document.getElementById("password").value;
+          
+          if (mobile.length < 7 || isNaN(mobile.replace('+', '').replace(' ', ''))) {
+            alert("Please enter a valid mobile number");
+            e.preventDefault();
+            return;
+          }
+          if (password.length < 6) {
+            alert("Password must be at least 6 characters");
+            e.preventDefault();
+            return;
+          }
+        });
+      }
+
+      // Elegant GSAP Sequence Animation
+      const tl = gsap.timeline();
+
+      // 1. Reveal headers by rising up out of hidden overflow container
+      tl.to(".login-reveal-text", {
+        y: 0,
+        opacity: 1,
+        duration: 0.8,
+        stagger: 0.15,
+        ease: "power3.out",
+        startAt: { y: 30, opacity: 0 }
+      });
+
+      // 2. Scale & reveal login card body box container smoothly
+      tl.to(".login-card", {
+        scale: 1,
+        opacity: 1,
+        duration: 1,
+        ease: "power4.out",
+        startAt: { scale: 0.92, opacity: 0 }
+      }, "-=0.4");
+
+      // 3. Stagger inner form labels, inputs & buttons smoothly into focus
+      tl.to(".form-element", {
+        y: 0,
+        opacity: 1,
+        stagger: 0.08,
+        duration: 0.6,
+        ease: "power2.out",
+        startAt: { y: 12, opacity: 0 }
+      }, "-=0.7");
+    });
+  </script>
+</body>
+</html>

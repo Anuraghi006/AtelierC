@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AtelierC | Contact</title>
+
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+     <!-- favicon -->
+     <link rel="shortcut icon" href="https://i.postimg.cc/QdQKnfWY/logo.png" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Birthstone&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Jura:wght@300..700&family=Love+Light&family=Nabla&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Parisienne&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&family=Press+Start+2P&family=Quicksand:wght@300..700&family=WindSong:wght@400;500&display=swap" rel="stylesheet">    
+
+<style>
+.invite-card::after{
+  content:"";
+  position:absolute;
+  inset:10px;
+  pointer-events:none;
+}
+.invite-card:hover{
+  transform: translatey(-6px) rotate(-0.2deg);
+  box-shadow: 0 18px 30px -10px rgba(109, 25, 64, 0.25);
+  transition: 0.3s ease;
+}
+#lt{
+  font-family: "Parisienne", cursive;
+}
+
+/* Contact Page Heading */
+.contact-heading{
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Contact Page Subheading */
+.contact-subtext{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+}
+
+/* Contact Information */
+.contact-info{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+}
+
+/* Form Labels */
+.contact-form label{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+}
+
+/* Form Inputs */
+.contact-form input,
+.contact-form textarea,
+.contact-form select{
+    font-family: 'Manrope', sans-serif;
+}
+
+/* Buttons */
+.contact-form button{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+ </style>
+</head>
+<body  class="bg-[#e2e4dc]">
+    
+<header>
+
+<nav class="bg-stone-50/90 backdrop-blur-xs fixed top-0 start-0 w-full z-50 border-b border-stone-200">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="index.html" class="flex items-center gap-2 sm:space-x-3 rtl:space-x-reverse">
+        <img src="https://i.postimg.cc/QdQKnfWY/logo.png" class="w-14 h-auto sm:w-[80px]" alt="Atelier C Logo">
+        <span class="text-xl mt-5 sm:text-2xl md:text-3xl text-heading font-semibold whitespace-nowrap tracking-tight" id="lt">
+            Atelier<span class="text-base sm:text-lg md:text-xl font-bold text-rose-900 ml-0.5">C</span>
+        </span>
+    </a>
+    <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+        <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-rose-900  hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-sticky" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+        </button>
+    </div>
+    <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+      <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li>
+          <a href="./index.html" class="block py-2 px-3  bg-brand  rounded-sm hover:text-rose-900 transition md:bg-transparent md:text-fg-brand md:p-0 md:hover:text-rose-900 transition" >Home</a>
+        </li>
+        <li>
+          <a href="./login.html" class="block py-2 px-3 text-heading rounded hover:text-rose-900 transition md:hover:text-rose-900 transition md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Login</a>
+        </li>
+        <li>
+          <a href="./Register.html" class="block py-2 px-3 text-heading rounded hover:text-rose-900 transition md:hover:bg-transparent md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Registration</a>
+        </li>
+        <li>
+          <a href="./booking.html" class="block py-2 px-3 text-heading rounded hover:text-rose-900 transition md:hover:bg-transparent md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Booking</a>
+        </li>
+        <li>
+          <a href="./contact.html" class="block py-2 px-3 text-heading  rounded text-rose-900 transition md:hover:bg-transparent md:border-0 md:hover:text-rose-900 transition md:p-0 md:dark:hover:bg-transparent">Contact</a>
+        </li>
+         <li>
+           <button type="button" class="flex text-sm ml-20 bg-neutral-primary rounded-full md:me-0 focus:ring-4 focus:ring-neutral-tertiary" id="user-menu-button" aria-expanded="false" data-dropdown-toggle="user-dropdown" data-dropdown-placement="bottom">
+        <span class="sr-only">Open user menu</span>
+        <img class="w-8 h-8 rounded-full" src="https://thumbsnap.com/i/75fdXf4B.jpg" alt="user photo">
+      </button>
+      <!-- Dropdown menu -->
+      <div class="z-50 hidden bg-rose-50 border border-default-medium rounded shadow-lg w-44" id="user-dropdown">
+        <div class="px-4 py-3 text-sm border-b border-default">
+          <span class="block text-heading font-medium">Nithya Das</span>
+          <span class="block text-body truncate">nithya123@gmail.com</span>
+        </div>
+        <ul class="p-2 text-sm text-body font-medium" aria-labelledby="user-menu-button">
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Dashboard</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Settings</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Earnings</a>
+          </li>
+          <li>
+            <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Sign out</a>
+          </li>
+        </ul>
+      </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+</header> 
+
+<main class="max-w-7xl mx-auto px-6  mt-20 md:px-8 py-12 w-full grid md:grid-cols-2 gap-12 items-start">
+  
+  <div>
+    <p class="text-xs tracking-widest font-semibold text-amber-600 mb-2 contact-eyebrow">GET IN TOUCH</p>
+    <h1 class="text-3xl md:text-4xl text-stone-900 mb-6 contact-heading">Let's talk about your event</h1>
+    <p class="text-stone-900 leading-relaxed mb-8 text-justify contact-paragraph">Have questions about booking formats, vendor dependencies, or custom themes? <br>Stop by our physical office studio or send a message over email anytime.</p>
+
+    <div class="space-y-6">
+
+     <div class="bg-white block max-w-sm p-6 border rounded border-rose-900 rounded-base shadow-xl/20 hover:bg-neutral-secondary-medium invite-card">
+      <div class="flex items-start gap-4">
+        <i class="fa-sharp fa-solid fa-location-dot fa-2xl invite-icon" style="color: rgb(116, 10, 34);"></i>
+         <div>
+            <h4 class="text-lg font-medium text-stone-900">Main Studio Office</h4>
+            <p class="text-sm text-stone-600 mt-1">MG Road, Round West, Thrissur<br>Kerala, India — 680001</p>
+        </div>
+      </div>
+     </div>
+     
+      <div class="bg-white block max-w-sm p-6 border rounded border-rose-900 rounded-base shadow-xl/20 hover:bg-neutral-secondary-medium invite-card">
+      <div class="flex items-start gap-4">
+        <i class="fa-solid fa-envelope fa-2xl invite-icon" style="color: rgb(116, 10, 34);"></i>
+         <div>
+            <h4 class="text-lg font-medium text-stone-900">Email Enquiries</h4>
+            <p class="text-sm text-stone-600 mt-1">hello@altelierc.example<br>support@altelierc.example</p>
+        </div>
+      </div>
+     </div>
+
+      <div class="bg-white block max-w-sm p-6 border rounded border-rose-900 rounded-base shadow-xl/20 hover:bg-neutral-secondary-medium invite-card">
+      <div class="flex items-start gap-4">
+        <i class="fa-solid fa-phone fa-2xl invite-icon" style="color: rgb(116, 10, 34);"></i>
+         <div>
+            <h4 class="text-lg font-medium text-stone-900">Phone & WhatsApp</h4>
+            <p class="text-sm text-stone-600 mt-1">+91 98765 43210<br>Mon - Sat, 9:00 AM - 6:00 PM</p>
+        </div>
+      </div>
+     </div>
+    </div>
+  </div>
+ 
+  <div class="w-full bg-stone-100 p-6 sm:p-10 rounded shadow-2xl border border-stone-200 mt-25 hover:shadow-lg hover:shadow-rose-900 contact-form-card">
+    <h3 class="text-xl font-normal text-stone-900 mb-8">Send a Quick Message</h3>
+    
+    <form class="space-y-6">
+      
+      <div class="relative z-0 w-full group form-field">
+        <input type="text" name="contact_name" id="contact_name" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+        <span class="field-underline absolute bottom-0 left-0 h-[2px] w-full bg-rose-900 origin-left pointer-events-none"></span>
+        <label for="contact_name" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Your Name</label>
+      </div>
+
+      <div class="relative z-0 w-full group form-field">
+        <input type="email" name="contact_email" id="contact_email" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+        <span class="field-underline absolute bottom-0 left-0 h-[2px] w-full bg-rose-900 origin-left pointer-events-none"></span>
+        <label for="contact_email" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Email Address</label>
+      </div>
+
+      <div class="relative z-0 w-full group form-field">
+        <input type="text" name="contact_subject" id="contact_subject" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " />
+        <span class="field-underline absolute bottom-0 left-0 h-[2px] w-full bg-rose-900 origin-left pointer-events-none"></span>
+        <label for="contact_subject" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Subject</label>
+      </div>
+
+      <div class="w-full form-field">
+        <label for="contact_message" class="block mb-2 text-sm font-medium text-heading">Message Body</label>
+        <textarea id="contact_message" rows="5" required class="bg-stone-900/20 border border-default-medium text-heading text-sm rounded-md hover:bg-amber-100/50 focus:ring-brand focus:border-brand block w-full p-3.5 shadow-xs placeholder:text-body" placeholder="Type your message here..."></textarea>
+      </div>
+
+      <div class="form-field">
+        <button type="submit" class="send-btn w-full text-white bg-rose-900 box-border border border-transparent hover:bg-rose-800 focus:ring-4 focus:ring-rose-800 shadow-xs font-medium leading-5 rounded-md text-sm px-6 py-3 focus:outline-none transition-colors">
+          Send Message
+        </button>
+      </div>
+
+    </form>
+  </div>
+
+</main>
+
+<section class="m-8">
+<footer class="bg-stone-200">
+    <div class="mx-auto w-full max-w-screen-xl">
+      <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+        <div>
+            <span class="text-xl sm:text-2xl md:text-3xl font-serif font-semibold tracking-tight text-gray-900 whitespace-nowrap" id="lt">
+              Atelier<span class="text-base sm:text-lg md:text-xl font-sans font-bold text-grey-400 ml-0.5">C</span>
+            </span>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="./index.html" class=" hover:underline">About</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./Register.html" class="hover:underline">Registration</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./booking.html" class="hover:underline">Booking</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./contact.html" class="hover:underline">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Services</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Birthday Party Planning</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Wedding Management</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Photography Services</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Corporate Event Management</a>
+                </li>
+                <li class="mb-4">
+                    <a href="./index.html" class="hover:underline">Workshops & Seminars</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Legal</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Licensing</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Download</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">iOS</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Android</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Windows</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">MacOS</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="px-4 py-6 bg-neutral-secondary-soft md:flex md:items-center md:justify-between">
+        <span class="text-sm text-body sm:text-center">© 2026 <a href="https://flowbite.com/">AtelierC™</a>. All Rights Reserved.
+        </span>
+        <div class="flex mt-4 sm:justify-center md:mt-0 space-x-2 rtl:space-x-reverse">
+          <a href="#" class="text-body hover:text-heading">
+                <i class="fa-brands fa-facebook fa-xl" style="color: rgb(0, 3, 6);"></i>
+                <span class="sr-only">Facebook page</span>
+            </a>
+           
+            <a href="#" class="text-body hover:text-heading ms-5">
+           <i class="fa-brands fa-x-twitter fa-xl" style="color: rgb(0, 3, 6);"></i>
+            <span class="sr-only">Twitter page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+            <i class="fa-brands fa-instagram fa-xl" style="color: rgb(0, 3, 6);"></i>
+            <span class="sr-only">Twitter page</span>
+            </a>
+            
+        </div>
+      </div>
+    </div>
+</footer>
+
+    </section>
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+<!-- gsap -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  gsap.registerPlugin(SplitText);
+
+  /* ---------- Eyebrow: letter-spacing expand ---------- */
+  gsap.from(".contact-eyebrow", {
+    opacity: 0,
+    letterSpacing: "-0.05em",
+    duration: 0.7,
+    ease: "power2.out"
+  });
+
+  /* ---------- Heading: word-by-word mask reveal ---------- */
+  SplitText.create(".contact-heading", {
+    type: "words",
+    mask: "words",
+    onSplit: (self) => {
+      return gsap.from(self.words, {
+        yPercent: 100,
+        opacity: 0,
+        duration: 0.8,
+        delay: 0.2,
+        stagger: 0.08,
+        ease: "expo.out"
+      });
+    }
+  });
+
+  /* ---------- Paragraph: clip-path wipe reveal ---------- */
+  gsap.fromTo(".contact-paragraph",
+    { clipPath: "inset(0 100% 0 0)", opacity: 0 },
+    { clipPath: "inset(0 0% 0 0)", opacity: 1, duration: 1, delay: 0.6, ease: "power3.inOut" }
+  );
+
+  /* ---------- Cards: 3D tilt-in, then icons pop with elastic bounce ---------- */
+  gsap.from(".invite-card", {
+    opacity: 0,
+    y: 50,
+    rotateX: -25,
+    transformPerspective: 600,
+    transformOrigin: "top center",
+    duration: 0.8,
+    stagger: 0.15,
+    delay: 0.5,
+    ease: "power3.out",
+    clearProps: "transform"
+  });
+
+  gsap.from(".invite-icon", {
+    scale: 0,
+    rotate: -45,
+    duration: 0.6,
+    stagger: 0.15,
+    delay: 0.9,
+    ease: "back.out(2.5)"
+  });
+
+  /* ---------- Form card: settle in with a slight rotation ---------- */
+  gsap.from(".contact-form-card", {
+    opacity: 0,
+    scale: 0.92,
+    rotate: -1.5,
+    duration: 0.9,
+    delay: 0.3,
+    ease: "power3.out",
+    clearProps: "transform"
+  });
+
+  /* ---------- Form fields: slide in + underline draws itself ---------- */
+  gsap.from(".form-field", {
+    opacity: 0,
+    x: -24,
+    duration: 0.5,
+    stagger: 0.12,
+    delay: 0.9,
+    ease: "power2.out"
+  });
+
+  gsap.from(".field-underline", {
+    scaleX: 0,
+    duration: 0.6,
+    stagger: 0.12,
+    delay: 1.1,
+    ease: "power2.out"
+  });
+
+  /* ---------- Submit button: magnetic hover ---------- */
+  const sendBtn = document.querySelector(".send-btn");
+  if (sendBtn) {
+    sendBtn.addEventListener("mousemove", (e) => {
+      const rect = sendBtn.getBoundingClientRect();
+      const x = e.clientX - rect.left - rect.width / 2;
+      const y = e.clientY - rect.top - rect.height / 2;
+      gsap.to(sendBtn, { x: x * 0.25, y: y * 0.4, duration: 0.3, ease: "power2.out" });
+    });
+    sendBtn.addEventListener("mouseleave", () => {
+      gsap.to(sendBtn, { x: 0, y: 0, duration: 0.5, ease: "elastic.out(1, 0.4)" });
+    });
+  }
+});
+</script>
+
+</body>
+</html>
